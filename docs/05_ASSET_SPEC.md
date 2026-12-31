@@ -20,3 +20,13 @@ Display plate with object-fit cover on appropriate wide desktop, focal positioni
 Per entry: assetId, worldId (null only for opening), kind=cinematic-plate, path, required, status (ready/planned), width, height, sizeBytes, sourceType, creator, sourceUrl when applicable, licence/rights statement, attribution, aiGenerated, sha256. Ready means the bytes exist and technical checks/provenance are recorded. The root releaseApproved flag is true following the owner's explicit approval of the actual visuals and publication rights. Release checks verify hashes/bytes and browser image decoding/dimensions; no bespoke image decoder. Rights policy reserves applicable rights in original artwork to extent held, identifies AI involvement, does not claim that output is public domain or copyright ownership. No unlicensed third-party imagery. Generate public credits in WO-004.
 
 Current technical inventory: nine WebP plates, total 2,286,674 bytes; no optional maps. Owner artwork approval received; actual rendering/browser acceptance pending. First-load goal is a target until measured. 
+
+## WO-001 owner-approved final visual integration, 31 December 2026
+
+The owner's final WO-001 instruction and ADR-0003 supersede this specification's earlier exclusion of additional visual asset classes. The opening plate is now the supplied 1672×941 multi-galaxy panorama at its existing ID/path. The eight destination plates retain their approved bytes. Two additional 1672×941 WebP files are shared auxiliary visuals: `cockpit-overlay.webp` (transparent stationary foreground) and `warp-tunnel.webp` (animated authored transit texture). They are recorded separately from the nine primary plates in `data/asset_manifest.json`; checksums, byte counts, dimensions, AI provenance and approval metadata are validated for all eleven shipped WebP files. The cockpit's transparent centre was verified in the owner-supplied asset package.
+
+The revised opening and two shared assets are original AI-generated visuals supplied for this project. They remain subject to `docs/RIGHTS_POLICY.md`: rights are reserved to the extent held by the owner, with no blanket copyright claim or third-party licence inferred. Browser composition and motion remain subject to owner visual acceptance.
+
+## WO-001 planetary approach correction
+
+The original blue crystalline opening artwork from the preparation baseline is reused byte-for-byte as `ai-approach.webp`. It is one destination-specific auxiliary approach visual, not a tenth primary opening/destination plate. The current panorama remains the opening and all eight destination artworks remain unchanged. The manifest validates its baseline hash, dimensions and provenance. The approved cockpit and warp remain the two shared auxiliary visuals.

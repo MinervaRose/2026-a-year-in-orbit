@@ -8,3 +8,7 @@ Approval date: 31 December 2026
 - **Contest participation:** the official contest terms govern the actual submission independently of the repository licence choice. The owner reviews the final publication before submission.
 
 This is the owner's approved repository rights policy. It applies to A Year in Orbit; it does not change licences of the referenced repositories or publications. Final licence files and attribution notices must implement this separation, not apply the MIT or CC BY terms to the personal archive and original visuals by default.
+
+The owner-supplied WO-001 opening panorama, transparent cockpit foreground and warp tunnel texture are original AI-generated project visuals. Their individual provenance, hashes and attribution are recorded in `data/asset_manifest.json`. They are covered by the visual-asset reservation above; their inclusion does not change the code or documentation licences.
+
+The owner-authorised `ai-approach.webp` reuses the original blue crystalline preparation opening artwork without modification. Its provenance and original checksum are recorded separately in the asset manifest under the same visual-asset rights reservation.

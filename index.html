@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#060817" />
+    <title>2026 — A Year in Orbit</title>
+  </head>
+  <body>
+    <main id="app" class="experience">
+      <div id="viewport" class="viewport">
+        <div id="scene" class="scene" aria-hidden="true"></div>
+        <div id="plates" class="plates" aria-hidden="true"></div>
+        <div id="approach" class="approach" aria-hidden="true" hidden></div>
+        <div id="veil" class="veil" aria-hidden="true"></div>
+        <img id="cockpit" class="cockpit" alt="" aria-hidden="true" />
+      </div>
+      <aside id="navigation" class="flight-computer" aria-label="Flight computer">
+        <p id="navigation-state" class="flight-state" role="status" aria-live="polite">Destination programmed</p>
+        <p id="navigation-destination" class="flight-destination">Artificial Intelligence</p>
+        <div class="telemetry" aria-label="Voyage telemetry">
+          <span><small>Distance</small><b id="distance-value">— pc</b></span>
+          <span><small>Warp</small><b id="warp-value">0%</b></span>
+          <span><small>Progress</small><b id="route-value">0%</b></span>
+        </div>
+      </aside>
+      <section class="intro" aria-labelledby="destination-title">
+        <h1 id="destination-title"><span class="title-year">2026</span><span class="title-name">A YEAR IN ORBIT</span></h1>
+        <p id="journey-subtitle" class="subtitle">A journey through a year of discovery</p>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <p id="arrival-context" class="arrival-context" hidden>MSc AI · Capstone &amp; Defence</p>
+        <div class="actions">
+          <button id="begin" type="button">Begin voyage</button>
+          <button id="skip" type="button" hidden>Skip flight</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -11,14 +11,15 @@
       "status": "ready",
       "width": 1672,
       "height": 941,
-      "sizeBytes": 73956,
+      "sizeBytes": 252116,
+      "assetApproval": "owner-approved-2026-12-31",
       "sourceType": "ai-generated",
-      "creator": "OpenAI image generation, directed by MinervaRose (owner) and ChatGPT",
+      "creator": "Original AI-generated artwork for 2026 — A Year in Orbit, supplied by owner, 31 December 2026",
       "sourceUrl": null,
       "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
-      "attribution": "Original AI-generated cinematic art for 2026 — A Year in Orbit; OpenAI image generation, 31 December 2026.",
+      "attribution": "Original AI-generated opening panorama for 2026 — A Year in Orbit, 31 December 2026.",
       "aiGenerated": true,
-      "sha256": "c0a4b8ee38ef47c36aa8e90f11b32d7e9843fca67294fdbe277bdaaf7d15716a"
+      "sha256": "538907342ba5a9d931ee0b05b1d13c94aceedca68283a87755c4ee313d8d7b12"
     },
     {
       "assetId": "ai-plate",
@@ -163,6 +164,64 @@
       "attribution": "Original AI-generated cinematic art for 2026 — A Year in Orbit; OpenAI image generation, 31 December 2026.",
       "aiGenerated": true,
       "sha256": "fa25113c5e67f6da82ed4977271117a18139fd3789883f952ecb0837a981008f"
+    }
+  ],
+  "auxiliaryAssets": [
+    {
+      "assetId": "ai-approach",
+      "worldId": "ai",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/ai-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 73956,
+      "assetApproval": "owner-authorised-wo-001-approach",
+      "sourceType": "ai-generated",
+      "creator": "OpenAI image generation, directed by MinervaRose (owner) and ChatGPT",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original blue crystalline planet artwork from the approved preparation baseline, reused for the Artificial Intelligence approach.",
+      "aiGenerated": true,
+      "sha256": "c0a4b8ee38ef47c36aa8e90f11b32d7e9843fca67294fdbe277bdaaf7d15716a"
+    },
+    {
+      "assetId": "cockpit-overlay",
+      "kind": "shared-cockpit-overlay",
+      "path": "assets/cinematic/cockpit-overlay.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 636778,
+      "assetApproval": "owner-approved-2026-12-31",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated artwork for 2026 — A Year in Orbit, supplied by owner, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated transparent cockpit foreground for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "6abe155e2f2253332f283967b20cb084f0d9ce155b55a55ae148d209e9a86a91",
+      "transparentWindowVerified": true
+    },
+    {
+      "assetId": "warp-tunnel",
+      "kind": "shared-warp-texture",
+      "path": "assets/cinematic/warp-tunnel.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 241462,
+      "assetApproval": "owner-approved-2026-12-31",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated artwork for 2026 — A Year in Orbit, supplied by owner, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated warp tunnel texture for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "85ab324a624ab72e601178fc12fa9402d4e5f65bbe51f8e0f49d129f58625d32"
     }
   ]
 }

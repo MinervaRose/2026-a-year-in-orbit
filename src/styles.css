@@ -1,0 +1,93 @@
+:root { color-scheme: dark; font-family: 'Space Grotesk', 'Avenir Next', 'Segoe UI', sans-serif; color: #E3E6F4; background: #02030a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { min-height: 100svh; display: grid; place-items: center; }
+button { font: inherit; }
+[hidden] { display: none !important; }
+
+.experience { position: relative; width: min(100vw, 177.68svh); aspect-ratio: 1672 / 941; overflow: hidden; background: #060817; isolation: isolate; }
+.viewport, .scene, .plates, .approach, .veil, .cockpit { position: absolute; inset: 0; width: 100%; height: 100%; }
+.viewport { overflow: hidden; }
+.scene { z-index: 1; opacity: 0; transition: opacity 1.6s ease; }
+.in-flight .scene, .arrived .scene { opacity: 1; }
+.scene canvas { display: block; width: 100%; height: 100%; }
+.plates { z-index: 0; pointer-events: none; }
+.plate-reveal .plates, .arrived .plates { z-index: 3; }
+.plate { display: block; width: 100%; height: 100%; object-fit: cover; }
+.approach { z-index: 2; overflow: hidden; pointer-events: none; }
+.approach img { display: block; width: 100%; height: 100%; object-fit: cover; will-change: transform; }
+.veil { z-index: 4; background: #060817; opacity: 0; pointer-events: none; transition: opacity .38s ease; }
+.veil.visible { opacity: 1; }
+.cockpit { z-index: 5; object-fit: contain; pointer-events: none; user-select: none; }
+.warp-layer { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.warp-layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; pointer-events: none; }
+.warp-phase { will-change: transform, opacity; }
+
+.experience:not(.plate-reveal):not(.arrived) .plate { animation: panorama-drift 84s ease-in-out infinite alternate; }
+.experience:not(.plate-reveal):not(.arrived) .plates::after { content: ''; position: absolute; inset: 0; opacity: .46; pointer-events: none; background-image: radial-gradient(1px 1px at 13% 17%, #e3e6f4 95%, transparent), radial-gradient(1px 1px at 29% 56%, #c3bbf2 95%, transparent), radial-gradient(1px 1px at 62% 24%, #e3e6f4 95%, transparent), radial-gradient(2px 2px at 78% 68%, #aebfe8 95%, transparent); background-size: 41% 52%; animation: distant-stars 69s ease-in-out infinite alternate; }
+@keyframes panorama-drift { from { transform: scale(1.035) translate3d(-.35%, .18%, 0); } to { transform: scale(1.055) translate3d(.35%, -.18%, 0); } }
+@keyframes distant-stars { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-1.5%, .7%, 0); } }
+
+.intro, .flight-computer { position: absolute; z-index: 6; pointer-events: none; }
+.intro > *, .intro button { pointer-events: auto; }
+.intro { top: 24%; left: 7%; width: 46%; display: flex; flex-direction: column; align-items: flex-start; text-shadow: 0 2px 18px rgba(2,3,11,.85); }
+h1 { margin: 0; font-family: 'Space Grotesk', 'Bahnschrift', 'Avenir Next', 'Segoe UI', sans-serif; font-weight: 400; line-height: 1.03; }
+.title-year, .title-name { display: block; }
+.title-year { font-size: clamp(4.5rem, 8.5vw, 9.5rem); font-weight: 300; letter-spacing: -.08em; line-height: .9; }
+.title-name { margin-top: .55rem; font-size: clamp(1.4rem, 2.9vw, 3rem); font-weight: 400; letter-spacing: .15em; white-space: nowrap; }
+.subtitle { margin: 1.25rem 0 0; font-size: clamp(1rem, 1.38vw, 1.45rem); line-height: 1.45; font-style: italic; }
+.status { margin: .55rem 0 0; font-size: .9rem; line-height: 1.45; color: #d7d9e8; }
+.status:empty { display: none; }
+.actions { display: flex; gap: .75rem; margin-top: 2rem; }
+button { min-height: 52px; border: 1px solid rgba(193,178,255,.82); border-radius: 999px; padding: .8rem 1.4rem; color: #f0eeff; background: linear-gradient(110deg, rgba(91,67,161,.92), rgba(31,28,82,.94)); box-shadow: inset 0 1px rgba(255,255,255,.25), 0 0 17px rgba(112,91,204,.29); cursor: pointer; font-size: .98rem; letter-spacing: .02em; transition: background .3s ease, box-shadow .3s ease, transform .3s ease; }
+#begin::after { content: '→'; display: inline-block; margin-left: 1.65rem; font-size: 1.28rem; line-height: .7; transition: transform .3s ease; }
+#begin:hover::after { transform: translateX(4px); }
+button:hover { background: linear-gradient(110deg, rgba(112,84,190,.98), rgba(47,39,112,.98)); box-shadow: inset 0 1px rgba(255,255,255,.3), 0 0 25px rgba(139,113,224,.46); transform: translateY(-2px); }
+button:focus-visible { outline: 3px solid #E3E6F4; outline-offset: 4px; }
+
+.flight-computer { inset: 0; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; text-shadow: 0 2px 11px #030411; }
+.flight-state { position: absolute; top: 8%; left: 7%; margin: 0; padding-left: .8rem; border-left: 2px solid #a68ce4; font-weight: 600; }
+.flight-destination { position: absolute; top: 11.6%; left: 7%; margin: 0; font-size: clamp(.85rem, 1.2vw, 1.2rem); font-weight: 300; letter-spacing: .03em; text-transform: none; }
+.telemetry { position: absolute; bottom: 3.2%; left: 31%; right: 31%; display: flex; justify-content: space-around; align-items: center; gap: .75rem; padding: .4rem .8rem; border: 1px solid rgba(174,158,236,.26); border-radius: .35rem; background: rgba(5,7,23,.68); box-shadow: 0 0 18px rgba(8,6,36,.5); }
+.telemetry span { display: flex; flex-direction: column; align-items: center; gap: .18rem; white-space: nowrap; }
+.telemetry small { color: #c1bddc; font-size: .58rem; letter-spacing: .16em; }
+.telemetry b { color: #f0edff; font-size: .87rem; font-weight: 500; letter-spacing: .02em; text-transform: none; }
+.experience:not(.in-flight):not(.arrived) .telemetry { display: none; }
+
+.intro.travelling { top: auto; left: auto; right: 5.5%; bottom: 3.5%; width: auto; }
+.intro.travelling .actions { margin: 0; }
+#skip { min-height: 38px; padding: .35rem .7rem; border: 0; border-radius: 0; background: none; box-shadow: none; font-size: .78rem; font-style: italic; text-shadow: 0 2px 9px #060817; }
+#skip:hover { transform: none; text-decoration: underline; }
+.intro.settled { top: 16%; width: 50%; }
+.intro.settled .status { order: -1; margin: 0 0 .8rem; padding-left: .8rem; border-left: 2px solid #a68ce4; text-transform: uppercase; letter-spacing: .2em; font-size: .76rem; }
+.intro.settled h1 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 300; letter-spacing: -.025em; }
+.arrival-context { margin: .8rem 0 0 .9rem; font-size: clamp(.95rem, 1.2vw, 1.25rem); color: #e2e1ed; }
+.arrived .flight-state, .arrived .flight-destination { display: none; }
+
+@media (max-width: 700px) {
+  body { display: block; }
+  .experience { width: 100%; min-height: 100svh; aspect-ratio: auto; display: flex; flex-direction: column; overflow: hidden; }
+  .viewport { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 1672 / 941; flex: none; order: 1; }
+  .intro, .intro.settled { position: relative; top: auto; left: auto; right: auto; bottom: auto; width: 100%; order: 2; padding: 1.5rem 1.45rem 1rem; text-shadow: none; }
+  .intro.travelling { width: 100%; order: 3; padding-top: 0; align-items: flex-end; }
+  .title-year { font-size: clamp(4.3rem, 17vw, 6.3rem); }
+  .title-name { font-size: clamp(1.25rem, 5.5vw, 2rem); letter-spacing: .12em; }
+  .subtitle { margin-top: 1rem; font-size: 1.05rem; }
+  .actions { margin-top: 1.5rem; }
+  .flight-computer { position: relative; inset: auto; width: 100%; order: 3; padding: .7rem 1.45rem 1.3rem; text-shadow: none; }
+  .in-flight .flight-computer { order: 2; }
+  .flight-state, .flight-destination, .telemetry { position: static; }
+  .flight-state { margin: 0 0 .4rem; }
+  .flight-destination { margin: 0 0 1rem; font-size: 1rem; }
+  .telemetry { width: 100%; justify-content: space-between; padding: .65rem .8rem; }
+  .telemetry small { font-size: .55rem; }
+  .telemetry b { font-size: .79rem; }
+  .arrived .flight-computer { padding-top: 0; }
+  .intro.settled h1 { font-size: clamp(2.3rem, 9.5vw, 3.5rem); }
+  #skip { padding-right: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .experience:not(.plate-reveal):not(.arrived) .plate, .experience:not(.plate-reveal):not(.arrived) .plates::after { animation: none; }
+  .scene, .veil, button, #begin::after { transition: none; }
+  button:hover { transform: none; }
+}
