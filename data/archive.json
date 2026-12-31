@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 1,
+  "archiveYear": 2026,
+  "releaseApproved": true,
+  "records": [
+    {
+      "id": "msc-final-capstone",
+      "worldId": "ai",
+      "type": "capstone",
+      "title": "Industry-Integrated AI Systems Synthesis",
+      "date": {
+        "value": "2026-03",
+        "precision": "month",
+        "kind": "milestone"
+      },
+      "experience": "I completed the final capstone of my MSc in Artificial Intelligence, exploring a governed, multimodal aerospace anomaly-triage architecture: uncertainty-aware routing, evaluation, escalation and auditable decisions.",
+      "outcome": "The capstone and defence concluded the degree, awarded First Class Honours in 2026. A research and educational artefact, not an operational aerospace system.",
+      "learned": "I learned to treat evaluation, uncertainty and human oversight as integral parts of an AI system rather than additions made after modelling.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Capstone repository",
+          "url": "https://github.com/MinervaRose/industry-integrated-ai-systems-synthesis"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "nasa-arset",
+      "worldId": "earth-space",
+      "type": "training",
+      "title": "NASA ARSET — Applied Remote Sensing",
+      "date": null,
+      "experience": "I explored foundational remote sensing and three applied uses of satellite observations: agricultural flash drought, aerosols and surface-water monitoring.",
+      "outcome": "Four training achievements in 2026 across complementary sensors, environmental variables and remote sensing methods.",
+      "learned": "I learned to consider what a sensor actually measures, its spatial and temporal limitations, and how complementary observations can improve an environmental interpretation.",
+      "items": [
+        {
+          "title": "Fundamentals of Remote Sensing",
+          "date": {
+            "value": "2026-09",
+            "precision": "month",
+            "kind": "completion"
+          },
+          "sources": []
+        },
+        {
+          "title": "Agricultural Flash Drought Detection using Solar-Induced Fluorescence and Soil Moisture Data",
+          "date": {
+            "value": "2026-09",
+            "precision": "month",
+            "kind": "training"
+          },
+          "sources": []
+        },
+        {
+          "title": "Geostationary Remote Sensing of Aerosols for Air Quality Applications in North America",
+          "date": {
+            "value": "2026-10",
+            "precision": "month",
+            "kind": "training"
+          },
+          "sources": []
+        },
+        {
+          "title": "Monitoring Surface Water with SAR for Water Resource Management",
+          "date": {
+            "value": "2026-10",
+            "precision": "month",
+            "kind": "training"
+          },
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "unu-geospatial",
+      "worldId": "earth-space",
+      "type": "training",
+      "title": "UNU-INWEH — Geospatial Data and Drought",
+      "date": null,
+      "experience": "I explored geospatial analysis with ChatGPT and Google Earth Engine, and spatiotemporal drought assessment using the Earth Engine platform.",
+      "outcome": "Two courses completed in November 2026 through the United Nations University Institute for Water, Environment and Health.",
+      "learned": "This learning connected geospatial computation with the interpretation of environmental change across space and time, while reinforcing the need to check AI-assisted analysis against the underlying data.",
+      "items": [
+        {
+          "title": "Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine",
+          "date": {
+            "value": "2026-11",
+            "precision": "month",
+            "kind": "completion"
+          },
+          "sources": []
+        },
+        {
+          "title": "Spatiotemporal Drought Assessment by Leveraging Google Earth Engine Platform",
+          "date": {
+            "value": "2026-11",
+            "precision": "month",
+            "kind": "completion"
+          },
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "orisat",
+      "worldId": "earth-space",
+      "type": "training",
+      "title": "ORISAT — Remote Sensing of Natural Hazards",
+      "date": {
+        "value": "2026",
+        "precision": "year",
+        "kind": "milestone"
+      },
+      "experience": "I explored how remote sensing can support the observation and interpretation of natural hazards, through the Université Grenoble Alpes course on FUN MOOC.",
+      "outcome": "Achievement badge for Remote Sensing of Natural Hazards (ORISAT).",
+      "learned": "This exploration reinforced the importance of choosing observation methods that match the hazard, its dynamics and the evidence available.",
+      "items": [],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "planetary-protection",
+      "worldId": "earth-space",
+      "type": "training",
+      "title": "Introduction to Planetary Protection",
+      "date": {
+        "value": "2026-10-31",
+        "precision": "day",
+        "kind": "completion"
+      },
+      "experience": "I studied the principles behind planetary protection through the Open University, including the need to safeguard environments and scientific investigations during exploration.",
+      "outcome": "Completed the introductory learning activity in October 2026.",
+      "learned": "I gained a wider perspective on space exploration: scientific discovery must also consider contamination, responsibility and the protection of future evidence.",
+      "items": [],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "youzetia",
+      "worldId": "research",
+      "type": "research",
+      "title": "Youzetia",
+      "date": {
+        "value": "2026-12",
+        "precision": "month",
+        "kind": "publication"
+      },
+      "experience": "I developed a concept for an open, participatory discovery platform intended to broaden access to scientific exploration and collaboration.",
+      "outcome": "A published conceptual research artefact proposing a direction for participatory discovery. The platform is not represented as a deployed service.",
+      "learned": "This work clarified the importance of designing participation, evidence and learning together, while separating the promise of a concept from the evidence that a prototype or pilot would need to establish.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Youzetia publication (Zenodo DOI)",
+          "url": "https://doi.org/10.5281/zenodo.24898060"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "bioacoustic-topology",
+      "worldId": "research",
+      "type": "research",
+      "title": "Bioacoustic Topology",
+      "date": {
+        "value": "2026-05-09",
+        "precision": "day",
+        "kind": "archive-release"
+      },
+      "experience": "I explored Eurasian blue tit vocal sequences as dynamic acoustic signals, using state-space and manifold representations to investigate structure in birdsong.",
+      "outcome": "An archived exploratory research/software release with computational representations of vocal sequences; not a validated biological conclusion.",
+      "learned": "I learned to distinguish useful mathematical representations from biological interpretations, and to treat patterns in latent spaces as hypotheses that require further evidence.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Research repository",
+          "url": "https://github.com/MinervaRose/bioacoustic-topology"
+        },
+        {
+          "label": "Archived software release",
+          "url": "https://zenodo.org/records/20098321"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "world-not-made-of-things",
+      "worldId": "writing-reason",
+      "type": "essay",
+      "title": "The World Is Not Made of Things",
+      "date": {
+        "value": "2026-01-11",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I explored how states, symmetries and mathematical representations can reorganise our understanding of physical reality.",
+      "outcome": "An explanatory Medium essay linking physics, mathematical structure and philosophical interpretation.",
+      "learned": "Writing this essay reinforced how a change of mathematical representation can transform the questions we ask about reality.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/the-world-is-not-made-of-things-a486eb9b84c2"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "spinors-two-geometries",
+      "worldId": "writing-reason",
+      "type": "essay",
+      "title": "Spinors at the Intersection of Two Geometries",
+      "date": {
+        "value": "2026-07-23",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I considered how spinors provide a mathematical language connecting spacetime transformations and internal symmetries.",
+      "outcome": "An accessible Medium essay introducing the relationship between two mathematical geometries.",
+      "learned": "This exploration deepened my interest in the way abstract geometric structures can connect seemingly distinct physical descriptions.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/spinors-at-the-intersection-of-two-geometries-1de69fed2305"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "intelligence-wouldnt-give-up",
+      "worldId": "writing-reason",
+      "type": "essay",
+      "title": "The Intelligence That Wouldn’t Give Up",
+      "date": {
+        "value": "2026-08-11",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I considered persistent AI agents, the safety implications of extended search and the question of when an autonomous system should stop.",
+      "outcome": "A Medium essay on agentic persistence, security and reconsideration.",
+      "learned": "I learned to examine stopping conditions as part of effective agent design, alongside persistence and the ability to explore alternatives.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/the-intelligence-that-wouldnt-give-up-edde7940f7db"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "ai-wrong-scale",
+      "worldId": "writing-reason",
+      "type": "essay",
+      "title": "Perhaps AI Has Been Defined at the Wrong Scale",
+      "date": {
+        "value": "2026-09-29",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I explored a speculative distinction between an AI model at a moment in time and a system whose development unfolds through a persistent history.",
+      "outcome": "A Medium essay proposing a temporal perspective on AI; it does not establish consciousness or subjective experience.",
+      "learned": "The distinction between retaining information and being changed by experience helped me formulate more precise questions about developmental AI.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/perhaps-ai-has-been-defined-at-the-wrong-scale-7e07da2e8318"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "machines-to-suffer",
+      "worldId": "writing-reason",
+      "type": "essay",
+      "title": "Before We Teach Machines to Suffer",
+      "date": {
+        "value": "2026-12-05",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I used science fiction and emerging discussions of biological computation to consider ethical responsibilities under uncertainty.",
+      "outcome": "A Medium essay published in Alt. on the possible ethical implications of developing new forms of intelligence, without claiming current systems are sentient.",
+      "learned": "This exploration reinforced the value of precaution and epistemic humility when the properties of emerging systems remain uncertain.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/ctrl-alt/before-we-teach-machines-to-suffer-bf040747a247"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "living-in-tails-pair",
+      "worldId": "writing-reflection",
+      "type": "essay",
+      "title": "Living in the Tails — two essays",
+      "date": null,
+      "experience": "I explored how statistical rarity, societal design and cognitive diversity can shape a person’s experiences and sense of connection.",
+      "outcome": "Two related personal and philosophical Medium essays published in January and August 2026.",
+      "learned": "Writing the pair helped me connect abstract ideas about distributions and intersections with the lived complexity of mutual recognition.",
+      "items": [
+        {
+          "title": "Living in the Tails",
+          "date": {
+            "value": "2026-01-03",
+            "precision": "day",
+            "kind": "publication"
+          },
+          "sources": [
+            {
+              "label": "Read on Medium",
+              "url": "https://medium.com/@sabrina.jorgenson/living-in-the-tails-1b2ffcacc591"
+            }
+          ]
+        },
+        {
+          "title": "Living in the Tails: On Cognitive Companionship",
+          "date": {
+            "value": "2026-08-21",
+            "precision": "day",
+            "kind": "publication"
+          },
+          "sources": [
+            {
+              "label": "Read on Medium",
+              "url": "https://medium.com/@sabrina.jorgenson/living-in-the-tails-on-cognitive-companionship-59de1b6eb9a6"
+            }
+          ]
+        }
+      ],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "worth-disobeying",
+      "worldId": "writing-reflection",
+      "type": "essay",
+      "title": "Something Worth Disobeying For",
+      "date": {
+        "value": "2026-08-20",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I used literature and science fiction to explore creativity, autonomous goals and what writing might produce in the writer.",
+      "outcome": "A Medium essay examining machine creativity and obedience through a literary thought experiment.",
+      "learned": "The literary lens helped me articulate questions about autonomy that are not resolved simply by evaluating the quality of generated text.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/something-worth-disobeying-for-e7c53a179d27"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "exasperated-consultant",
+      "worldId": "writing-reflection",
+      "type": "essay",
+      "title": "Notes From a Slightly Exasperated Consultant",
+      "date": {
+        "value": "2026-08-30",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I reflected on communication, organisational ambiguity and the often invisible work of preparing professional teaching assignments.",
+      "outcome": "A humorous personal Medium essay about the value of clear information, responsibility and professional working conditions.",
+      "learned": "Writing about that experience reinforced the importance of clear specifications, timely answers and explicit responsibilities in educational work.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/notes-from-a-slightly-exasperated-consultant-9d083064389b"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "avenue-five",
+      "worldId": "writing-reflection",
+      "type": "essay",
+      "title": "Are We Heading Toward an Avenue 5 Society?",
+      "date": {
+        "value": "2026-09-13",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I drew on a science-fiction comedy to explore how reliance on automation could change a society’s relationship with technical expertise.",
+      "outcome": "A reflective Medium essay about cumulative dependence on automated competence.",
+      "learned": "This exploration clarified the need to preserve the ability to understand, interrogate and repair systems as automation becomes more capable.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/are-we-heading-toward-an-avenue-5-society-2a249adf714a"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "subtitled-reality",
+      "worldId": "writing-reflection",
+      "type": "essay",
+      "title": "Subtitled Reality: A Child’s Strange Awakening",
+      "date": {
+        "value": "2026-10-10",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I revisited childhood experiences of perception through the lens of language, memory and possible scientific explanations.",
+      "outcome": "A personal Medium essay connecting a remembered perceptual experience with questions about the diversity of cognition.",
+      "learned": "I reflected on the difference between subjective experience and its interpretation, and how difficult it can be to recognise forms of perception unlike our own.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/subtitled-reality-a-childs-strange-awakening-b1a1f16138e8"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "learning-before-why",
+      "worldId": "writing-reflection",
+      "type": "essay",
+      "title": "Learning Before We Know Why",
+      "date": {
+        "value": "2026-12-19",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I revisited earlier technical learning and considered how knowledge accumulated through curiosity can acquire new significance years later.",
+      "outcome": "A reflective Medium essay about intellectual exploration, interdisciplinary learning and access to discovery.",
+      "learned": "This retrospective helped me articulate why learning can be valuable even before we know which future questions or possibilities it will open.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@sabrina.jorgenson/learning-before-we-know-why-ae6b8a37d6e3"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "codex-mission-01",
+      "worldId": "engineering",
+      "type": "tutorial",
+      "title": "Can We See Time? — Mission 01",
+      "date": {
+        "value": "2026-12-21",
+        "precision": "day",
+        "kind": "publication"
+      },
+      "experience": "I explored four-dimensional ideas through a small interactive visualisation and a Codex-assisted, structured development workflow.",
+      "outcome": "The first MinervaRose Codex Labs tutorial and accompanying public repository, published in December 2026.",
+      "learned": "I learned to translate a scientific abstraction into a focused visual experience, and to specify the limits of what the representation actually demonstrates.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Mission 01 repository",
+          "url": "https://github.com/MinervaRose/4d-video-spacetime"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "codex-mission-02",
+      "worldId": "engineering",
+      "type": "tutorial",
+      "title": "The Listening Station — Mission 02",
+      "date": {
+        "value": "2026-12",
+        "precision": "month",
+        "kind": "publication"
+      },
+      "experience": "I built a scientific signal exploration exercise using controlled synthetic data, reproducible seeds and documented outputs.",
+      "outcome": "A MinervaRose Codex Labs mission with synthetic datasets, visual inspection and automated verification, published in December 2026.",
+      "learned": "The project reinforced the role of reproducible generation, explicit assumptions and visual checks when building a scientific learning tool.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Mission 02 repository",
+          "url": "https://github.com/MinervaRose/the-listening-station"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "codex-mission-03",
+      "worldId": "engineering",
+      "type": "tutorial",
+      "title": "The Invisible Worlds Observatory — Mission 03",
+      "date": {
+        "value": "2026-12",
+        "precision": "month",
+        "kind": "publication"
+      },
+      "experience": "I built an exoplanet transit investigation in which synthetic observations can be inspected to infer otherwise invisible planetary properties.",
+      "outcome": "A MinervaRose Codex Labs tutorial project using a structured, testable investigation workflow.",
+      "learned": "I learned how well-designed synthetic investigations can turn model assumptions, measurement noise and uncertain inference into opportunities for active learning.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Mission 03 repository",
+          "url": "https://github.com/MinervaRose/the-invisible-worlds-observatory"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "data-science-ml-mentoring",
+      "worldId": "education",
+      "type": "professional",
+      "title": "Data Science & Machine Learning mentoring",
+      "date": {
+        "value": "2026",
+        "precision": "year",
+        "kind": "activity"
+      },
+      "experience": "During 2026, I mentored learners working on data science and machine learning projects.",
+      "outcome": "Mentoring focused on project reasoning, model evaluation, methodological choices and explanation, without disclosing learner information.",
+      "learned": "Mentoring reinforced the difference between obtaining an answer and understanding why a method works, what its limitations are and how to justify a decision.",
+      "items": [],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "data-analysis-engineering-mentoring",
+      "worldId": "education",
+      "type": "professional",
+      "title": "Data Analysis & Data Engineering mentoring",
+      "date": {
+        "value": "2026",
+        "precision": "year",
+        "kind": "activity"
+      },
+      "experience": "I mentored learners training as Data Analysts and Data Engineers, supporting their understanding of data preparation, analysis and data-processing workflows.",
+      "outcome": "Mentoring activity involving analytical reasoning, data quality and the explanation of data-processing decisions.",
+      "learned": "Mentoring reinforced the importance of data quality, traceability and understanding how analysis and data-processing decisions support reliable results.",
+      "items": [],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "assessment-jury",
+      "worldId": "education",
+      "type": "professional",
+      "title": "Professional assessment and jury activities",
+      "date": {
+        "value": "2026",
+        "precision": "year",
+        "kind": "activity"
+      },
+      "experience": "I participated in professional assessment sessions, reviewing candidates’ work in relation to established evaluation criteria.",
+      "outcome": "Assessment activity undertaken in 2026; no individual candidates, confidential findings or assessment materials disclosed.",
+      "learned": "Assessment reinforced the importance of evidence-based judgement, consistent criteria and distinguishing observable competence from presentation quality.",
+      "items": [],
+      "sources": [],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "be-ledger-ready",
+      "worldId": "oort",
+      "type": "experiment",
+      "title": "Be Ledger Ready",
+      "date": {
+        "value": "2026",
+        "precision": "year",
+        "kind": "activity"
+      },
+      "experience": "I explored how deterministic ledger analytics and explainable AI can support preparation for financial review without replacing professional judgement.",
+      "outcome": "An OpenAI Build Week prototype with evidence-oriented findings, optional AI explanations and human review.",
+      "learned": "I learned to place deterministic evidence before AI explanation, limiting what a language model is allowed to infer or change.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Project repository",
+          "url": "https://github.com/MinervaRose/BeLedgerReady"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "nevermore-extension",
+      "worldId": "oort",
+      "type": "experiment",
+      "title": "Nevermore Extension",
+      "date": {
+        "value": "2026-12",
+        "precision": "month",
+        "kind": "activity"
+      },
+      "experience": "I developed a Gothic literary-correspondence interface extension for SillyTavern, transforming the latency of local AI generation into an atmospheric waiting experience with optional appearance and sound.",
+      "outcome": "A dependency-free UI extension, with a standalone preview and event-handling tests, validated on Linux Mint with Ollama against the documented SillyTavern version.",
+      "learned": "I learned how interface design can turn an unavoidable technical constraint into part of an experience, while keeping lifecycle events, privacy and optional settings under explicit control.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Project repository",
+          "url": "https://github.com/MinervaRose/nevermore-extension"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "airline-said-no",
+      "worldId": "oort",
+      "type": "experiment",
+      "title": "Airline Said No",
+      "date": {
+        "value": "2026-07",
+        "precision": "month",
+        "kind": "activity"
+      },
+      "experience": "I built an explainable assistant to help someone inspect an airline compensation refusal, organising the available evidence and providing a structured second opinion.",
+      "outcome": "An OpenAI Build Week prototype; a decision-support tool rather than a legal determination or guarantee of compensation.",
+      "learned": "The project reinforced the importance of transparent reasoning, careful handling of incomplete evidence and explicit limits when designing an assistant for real-world decisions.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Project repository",
+          "url": "https://github.com/MinervaRose/airline-said-no"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "midnight-apothecary",
+      "worldId": "oort",
+      "type": "experiment",
+      "title": "The Midnight Apothecary",
+      "date": {
+        "value": "2026-11",
+        "precision": "month",
+        "kind": "activity"
+      },
+      "experience": "I built a whimsical daily logic puzzle on Reddit Devvit, using a mischievous raccoon character and a recurring puzzle format.",
+      "outcome": "A playful hackathon project built for the Reddit Devvit platform, publicly described in 2026.",
+      "learned": "This project showed how a small, well-defined recurring interaction can connect technical constraints, logical game design and creative storytelling.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Project repository",
+          "url": "https://github.com/MinervaRose/the-midnight-apothecary"
+        }
+      ],
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "plant-watering-widget",
+      "worldId": "oort",
+      "type": "experiment",
+      "title": "Plant Watering Widget",
+      "date": null,
+      "experience": "I developed a compact Electron desktop widget that uses Open-Meteo weather data to suggest when plants may need watering, bringing temperature, rain and humidity information into a small everyday interface.",
+      "outcome": "A desktop widget with an animated plant companion, geolocation support, watering suggestions, pin-to-desktop mode and refresh.",
+      "learned": "This project reinforced how a focused interface can translate environmental observations into accessible everyday suggestions, without treating weather information as a direct measurement of a plant’s needs.",
+      "items": [],
+      "sources": [
+        {
+          "label": "Project repository",
+          "url": "https://github.com/MinervaRose/plant-watering-widget"
+        }
+      ],
+      "reviewStatus": "approved"
+    }
+  ]
+}

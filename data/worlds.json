@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 2,
+  "reviewStatus": "approved",
+  "star": {
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 1.5,
+    "color": "#FFF3D7"
+  },
+  "arrival": {
+    "position": [
+      -22,
+      7,
+      24
+    ],
+    "target": [
+      -7,
+      0,
+      2
+    ],
+    "plateAssetId": "opening-plate",
+    "platePath": "assets/cinematic/opening.webp",
+    "plateFocus": [
+      0.76,
+      0.5
+    ]
+  },
+  "defaults": {
+    "verticalFovDegrees": 42,
+    "near": 0.05,
+    "far": 350,
+    "heroSunFacingWeight": 0.45,
+    "approachSeconds": 4.5,
+    "flightSeconds": 5.0,
+    "twinFlightSeconds": 4.5,
+    "oortFlightSeconds": 5.0,
+    "starfieldSeed": 2026,
+    "maxProxyHeightFraction": 0.28,
+    "plateRevealSeconds": 0.75,
+    "plateMotionScale": 1.04
+  },
+  "worlds": [
+    {
+      "id": "ai",
+      "label": "Artificial Intelligence",
+      "kind": "planet",
+      "center": [
+        -10,
+        0,
+        3
+      ],
+      "radius": 1.2,
+      "baseColor": "#1B3659",
+      "atmosphere": {
+        "color": "#75B5DA",
+        "thicknessRatio": 0.025,
+        "strength": 0.5
+      },
+      "rotationRadiansPerSecond": 0.012,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": null,
+      "plateAssetId": "ai-plate",
+      "platePath": "assets/cinematic/ai.webp",
+      "plateFocus": [
+        0.72,
+        0.52
+      ],
+      "accentColor": "#8BA3B9"
+    },
+    {
+      "id": "earth-space",
+      "label": "Earth & Space",
+      "kind": "planet",
+      "center": [
+        -17,
+        1,
+        -6
+      ],
+      "radius": 1.35,
+      "baseColor": "#123C60",
+      "atmosphere": {
+        "color": "#86C7E9",
+        "thicknessRatio": 0.025,
+        "strength": 0.75
+      },
+      "rotationRadiansPerSecond": 0.014,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": null,
+      "plateAssetId": "earth-space-plate",
+      "platePath": "assets/cinematic/earth-space.webp",
+      "plateFocus": [
+        0.74,
+        0.5
+      ],
+      "accentColor": "#7BAF94"
+    },
+    {
+      "id": "research",
+      "label": "Research & Discovery",
+      "kind": "planet",
+      "center": [
+        -25,
+        -0.5,
+        -14
+      ],
+      "radius": 1.15,
+      "baseColor": "#244F3E",
+      "atmosphere": {
+        "color": "#83C5BF",
+        "thicknessRatio": 0.025,
+        "strength": 0.5
+      },
+      "rotationRadiansPerSecond": 0.011,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": null,
+      "plateAssetId": "research-plate",
+      "platePath": "assets/cinematic/research.webp",
+      "plateFocus": [
+        0.76,
+        0.52
+      ],
+      "accentColor": "#9BA96A"
+    },
+    {
+      "id": "writing-reason",
+      "label": "Science, Mathematics & Reasoning",
+      "kind": "planet",
+      "center": [
+        -36,
+        2,
+        -17
+      ],
+      "radius": 1.15,
+      "baseColor": "#736D94",
+      "atmosphere": {
+        "color": "#A4B5DB",
+        "thicknessRatio": 0.025,
+        "strength": 0.38
+      },
+      "rotationRadiansPerSecond": 0.01,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": "writing",
+      "plateAssetId": "writing-reason-plate",
+      "platePath": "assets/cinematic/writing-reason.webp",
+      "plateFocus": [
+        0.78,
+        0.44
+      ],
+      "accentColor": "#C3BDDA"
+    },
+    {
+      "id": "writing-reflection",
+      "label": "Curiosity, Imagination & Reflection",
+      "kind": "planet",
+      "center": [
+        -40.5,
+        1.3,
+        -20
+      ],
+      "radius": 1.05,
+      "baseColor": "#9D624B",
+      "atmosphere": {
+        "color": "#E9BD91",
+        "thicknessRatio": 0.025,
+        "strength": 0.44
+      },
+      "rotationRadiansPerSecond": 0.011,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": "writing",
+      "plateAssetId": "writing-reflection-plate",
+      "platePath": "assets/cinematic/writing-reflection.webp",
+      "plateFocus": [
+        0.81,
+        0.42
+      ],
+      "accentColor": "#F0B48B"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering & Creation",
+      "kind": "planet",
+      "center": [
+        -51,
+        -1,
+        -9
+      ],
+      "radius": 1.25,
+      "baseColor": "#542A1E",
+      "atmosphere": {
+        "color": "#D69969",
+        "thicknessRatio": 0.025,
+        "strength": 0.32
+      },
+      "rotationRadiansPerSecond": 0.013,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": null,
+      "plateAssetId": "engineering-plate",
+      "platePath": "assets/cinematic/engineering.webp",
+      "plateFocus": [
+        0.75,
+        0.53
+      ],
+      "accentColor": "#D16E35"
+    },
+    {
+      "id": "education",
+      "label": "Mentoring & Assessment",
+      "kind": "planet",
+      "center": [
+        -64,
+        2,
+        4
+      ],
+      "radius": 1.12,
+      "baseColor": "#478DAA",
+      "atmosphere": {
+        "color": "#ADDAF5",
+        "thicknessRatio": 0.025,
+        "strength": 0.46
+      },
+      "rotationRadiansPerSecond": 0.01,
+      "heroDistanceRadii": 10.0,
+      "twinGroup": null,
+      "plateAssetId": "education-plate",
+      "platePath": "assets/cinematic/education.webp",
+      "plateFocus": [
+        0.72,
+        0.45
+      ],
+      "accentColor": "#D9ECF3",
+      "subtitle": "Beyond my work as a data science and AI expert and independent researcher, I mentor learners and assess professional competencies."
+    },
+    {
+      "id": "oort",
+      "label": "The Oort Cloud",
+      "kind": "outer-region",
+      "center": [
+        -87,
+        0,
+        15
+      ],
+      "viewDistance": 10,
+      "objectMaterial": {
+        "baseColor": "#79818B",
+        "roughness": 0.94
+      },
+      "objects": [
+        {
+          "recordId": "be-ledger-ready",
+          "offset": [
+            -2.8,
+            0.3,
+            -1.7
+          ],
+          "radius": 0.64,
+          "seed": 41,
+          "color": "#9CA3A7"
+        },
+        {
+          "recordId": "nevermore-extension",
+          "offset": [
+            -1.2,
+            1.4,
+            1.0
+          ],
+          "radius": 0.48,
+          "seed": 71,
+          "color": "#626A79"
+        },
+        {
+          "recordId": "airline-said-no",
+          "offset": [
+            1.4,
+            -1.2,
+            -1.0
+          ],
+          "radius": 0.56,
+          "seed": 83,
+          "color": "#9A877E"
+        },
+        {
+          "recordId": "midnight-apothecary",
+          "offset": [
+            2.6,
+            1.0,
+            1.9
+          ],
+          "radius": 0.6,
+          "seed": 113,
+          "color": "#707D89"
+        },
+        {
+          "recordId": "plant-watering-widget",
+          "offset": [
+            0.1,
+            0.2,
+            0.0
+          ],
+          "radius": 0.42,
+          "seed": 131,
+          "color": "#9AA59B"
+        }
+      ],
+      "plateAssetId": "oort-plate",
+      "platePath": "assets/cinematic/oort.webp",
+      "plateFocus": [
+        0.76,
+        0.53
+      ]
+    }
+  ]
+}

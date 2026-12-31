@@ -1,0 +1,16 @@
+# ADR-0002 — Hybrid cinematic rendering
+Status: Accepted by owner, 31 December 2026. Individual artwork, world configuration and archive approved; asset and archive release flags set. Implementation quality remains subject to review.
+
+## Context
+ADR-0001 established the shared Three.js renderer and scripted voyage. Two real sphere/albedo trials demonstrated acceptable projection and transfer size but did not meet the owner's aesthetic requirement. A directly authored photorealistic orbital image produced superior atmospheric depth, relief, illumination and composition at low transfer cost. The owner explicitly approved the hybrid cinematic approach.
+
+## Decision
+Retain the one shared Three.js scene for real-time interplanetary flight, seeded stars, central light, small distant planet proxies, twin passage and five Oort proxies. Use nine supplied photographic-style cinematic WebP plates: one existing opening state and one per existing destination. The arrival/orbit scene transitions from the 3D flight through a short, controlled dark fade into its plate; no attempt to portray a plate as a spherical map. The opening and settled destinations use the actual supplied plates, with modest optional camera-like 2D framing movement and independently accessible HTML archive UI. Full-resolution assets are local, lazy loaded/prioritised as specified. Keep the planets small during 3D flight so the proxy appearance does not replace the authored scene. The artwork is on the right, with desktop navigation/content on the left. Mobile retains the subject through per-plate focal positioning and puts full records below the view.
+
+This is a specific rendering refinement within the frozen Bible's allowance for real-time 3D travel with precomputed/authored assets. This rendering decision does not change the approved Product Bible, destination count/order, archive selection, rights policy, four WO gates or time budget. Later owner factual corrections and destination naming are recorded in Bible v1.2. The internal education ID, art asset and route remain unchanged. ADR-0001 remains historical; its map-first close orbit, continuous uncut long shot, right panel and optional-map decisions are superseded by this ADR and v0.2 companion specifications.
+
+## Trade-off
+The finished close orbital frames have baked illumination; they do not supply a freely rotatable mesh, dynamic geological shadows or true 3D parallax. Depth and true 3D motion come from the transit scene; camera movement on a plate is deliberately slight. A purposeful film edit on darkness connects the two, including the twin crossing. No video, free flight, depth synthesis, bespoke per-planet shader, extra dependencies or additional gameplay. The plate-only mode is an effective reduced-motion/degraded-GPU experience; a full text archive remains available independently.
+
+## Gate
+WO-001 must demonstrate a compelling opening and real 3D approach followed by the approved AI plate at desktop and phone sizes. The owner judges the whole visual experience, including the transition, before WO-002. Do not silently regress to generic sphere-only orbit rendering, stretching or cropping out the artwork, or claim a continuous physical flight over the plate. If the blend fails, perform one bounded correction and return to owner review.
