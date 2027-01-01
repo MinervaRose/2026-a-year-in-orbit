@@ -65,7 +65,7 @@ button:focus-visible { outline: 3px solid #E3E6F4; outline-offset: 4px; }
 .telemetry span { display: flex; flex-direction: column; align-items: center; gap: .18rem; white-space: nowrap; }
 .telemetry small { color: #c1bddc; font-size: .58rem; letter-spacing: .16em; }
 .telemetry b { color: #f0edff; font-size: .87rem; font-weight: 500; letter-spacing: .02em; text-transform: none; }
-.experience:not(.in-flight):not(.arrived) .telemetry { display: none; }
+.experience:not(.in-flight):not(.arrived) .flight-computer { display: none; }
 
 .intro.travelling { top: auto; left: auto; right: 5.5%; bottom: 3.5%; width: auto; }
 .intro.travelling .actions { margin: 0; }
