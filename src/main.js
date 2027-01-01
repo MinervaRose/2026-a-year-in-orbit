@@ -6,8 +6,15 @@ import { createApproachLayer } from './scene/approach.js';
 import { heroPose, makePath, openingPose, samplePath, subtract, normalize, scale, lerp, smoothstep, flightPhase, warpEnvelope, warpVisibility } from './scene/voyage.js';
 import { createUI } from './ui.js';
 import { createNavigation } from './navigation.js';
+import { createArchive } from './archive.js';
+import { createStarMap } from './star-map.js';
+import { createSoundtrack } from './soundtrack.js';
 
 const ui = createUI();
+const music = document.querySelector('#voyage-music');
+music.src = publicAssetPath('assets/audio/newer-wave.mp3');
+const soundtrack = createSoundtrack(music, document.querySelectorAll('[data-music-toggle]'));
+const archive = createArchive(document.querySelector('#record-select'), document.querySelector('#record-content'));
 const app = document.querySelector('#app');
 const sceneContainer = document.querySelector('#scene');
 const plates = createPlates(document.querySelector('#plates'));
@@ -26,6 +33,9 @@ cockpit.src = publicAssetPath('assets/cinematic/cockpit-overlay.webp');
 cockpit.fetchPriority = 'high';
 const motionMedia = matchMedia('(prefers-reduced-motion: reduce)');
 let reducedMotion = motionMedia.matches;
+let motionOverride = null;
+let textMode = false;
+let mapMode = false;
 let state = 'opening';
 let currentIndex = -1;
 let targetIndex = -1;
@@ -40,14 +50,37 @@ let flightAbort = new AbortController();
 
 function wait(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
 function updateControls() { ui.controls({ currentIndex, count: worlds.length, state }); }
+const starMap = createStarMap(worlds, world => directArrival(worlds.indexOf(world)));
+function setMapMode(enabled) {
+  if (state === 'travelling') return;
+  mapMode = enabled;
+  ui.setMapMode(enabled);
+  if (enabled) {
+    starMap.update(worlds[currentIndex]?.id);
+    requestAnimationFrame(starMap.drawRoutes);
+    ui.mapReturn.focus();
+  } else ui.mapToggle.focus();
+}
 function failure(error) {
   cancelAnimationFrame(frame);
   scene = null;
-  if (state === 'travelling') void settle();
-  ui.fallback('3D is unavailable. Plate navigation remains available.');
+  if (state === 'travelling') void settle(true);
+  setTextMode(true);
+  ui.fallback('Cinematic rendering is unavailable. The reading view remains available.');
   console.warn('Transit renderer unavailable:', error.message);
 }
-async function settle() {
+function setTextMode(enabled) {
+  textMode = enabled;
+  ui.setTextMode(enabled);
+  if (enabled) {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    scene?.clearMotion();
+    // Changing presentation does not start the voyage from the landing page.
+    if (state === 'travelling') void settle(true);
+  }
+}
+async function settle(immediate = false) {
   if (state !== 'travelling') return;
   const mine = ++token;
   state = 'settled';
@@ -56,6 +89,15 @@ async function settle() {
   cancelAnimationFrame(frame);
   frame = 0;
   flightAbort.abort();
+  let archivePresented = false;
+  function presentArchive() {
+    ui.settled(world);
+    archive.show(world);
+    app.dataset.world = world.id;
+    updateControls();
+    archivePresented = true;
+  }
+  if (textMode || immediate) presentArchive();
   let artworkFailed = false;
   try {
     targetImage ??= await Promise.race([
@@ -75,14 +117,16 @@ async function settle() {
   }
   // Clear the opaque transit layers only after the new plate is committed.
   // This also keeps Skip deterministic while the target image is decoding.
+  plates.endDeparture();
   approach.clear();
   scene?.clearMotion();
   delete sceneContainer.dataset.phase;
   navigation.settle();
-  ui.settled(world);
-  app.dataset.world = world.id;
-  updateControls();
-  if (artworkFailed) ui.fallback('Arrival artwork could not load. Navigation remains available.');
+  if (!archivePresented) presentArchive();
+  if (artworkFailed) {
+    setTextMode(true);
+    ui.fallback('Arrival artwork could not load. The reading view remains available.');
+  }
   scene?.resize();
 }
 async function travel(index) {
@@ -101,6 +145,10 @@ async function travel(index) {
   approach.clear();
   navigation.setRoute(path, world);
   navigation.engage();
+  if (currentIndex >= 0 && !reducedMotion && !textMode && scene) {
+    plates.endDeparture();
+    plates.beginDeparture();
+  }
   ui.travelling(world.label);
   updateControls();
   scene?.resize();
@@ -108,7 +156,7 @@ async function travel(index) {
     plates.prepare(world.platePath).then(image => { if (mine === token) targetImage = image; }),
     approach.prepare(`assets/cinematic/${world.id}-approach.webp`).then(image => { if (mine === token) approachImage = image; })
   ]);
-  if (reducedMotion || !scene) { void settle(); return; }
+  if (reducedMotion || textMode || !scene) { void settle(true); return; }
   scene.render(from);
   await wait(380);
   if (mine !== token) return;
@@ -160,34 +208,95 @@ async function travel(index) {
   }, { signal: flightAbort.signal });
 }
 function start(index) {
-  if (state === 'travelling') return;
+  if (state === 'travelling' || index < 0 || index >= worlds.length || index === currentIndex) return;
+  soundtrack.engage();
   flightAbort.abort();
   flightAbort = new AbortController();
   void travel(index);
 }
+function directArrival(index) {
+  if (index < 0 || index >= worlds.length || state === 'travelling') return;
+  setMapMode(false);
+  soundtrack.engage();
+  if (index === currentIndex) return;
+  flightAbort.abort();
+  flightAbort = new AbortController();
+  targetIndex = index;
+  targetImage = null;
+  approachImage = null;
+  state = 'travelling';
+  const world = worlds[index];
+  const from = currentIndex < 0 ? opening : heroPose(worlds[currentIndex], config);
+  navigation.setRoute(makePath(from, heroPose(world, config), worlds), world);
+  app.dataset.world = world.id;
+  void settle(true);
+}
 ui.begin.addEventListener('click', () => start(0));
-ui.skip.addEventListener('click', () => void settle());
+ui.skip.addEventListener('click', () => void settle(true));
 ui.previous.addEventListener('click', () => start(currentIndex - 1));
-ui.next.addEventListener('click', () => start(currentIndex + 1));
-ui.destination.addEventListener('change', event => start(worlds.findIndex(world => world.id === event.target.value)));
-ui.replay.addEventListener('click', () => {
+ui.next.addEventListener('click', () => {
   if (state !== 'settled') return;
+  if (currentIndex === worlds.length - 1) {
+    state = 'complete';
+    soundtrack.finish();
+    ui.complete();
+    updateControls();
+  } else start(currentIndex + 1);
+});
+ui.mapToggle.addEventListener('click', () => setMapMode(true));
+ui.mapReturn.addEventListener('click', () => {
+  setMapMode(false);
+  if (state === 'settled') soundtrack.engage();
+});
+ui.mapText.addEventListener('click', () => { setMapMode(false); setTextMode(true); });
+function replayOpening() {
+  if (state === 'travelling') return;
+  soundtrack.reset();
+  setMapMode(false);
+  if (textMode) setTextMode(false);
   ++token;
   currentIndex = -1;
   state = 'opening';
   delete app.dataset.world;
+  plates.endDeparture();
   approach.clear();
+  scene?.clearMotion();
+  delete sceneContainer.dataset.phase;
   ui.opening();
   updateControls();
   navigation.setRoute(firstPath, worlds[0]);
   navigation.programmed();
-  plates.prepare(config.arrival.platePath).then(image => { if (state === 'opening') plates.show(image, config.arrival.plateFocus); }).catch(() => ui.fallback('Opening artwork could not load. Navigation remains available.'));
-  scene?.render(opening);
+  plates.prepare(config.arrival.platePath).then(image => { if (state === 'opening') plates.show(image, config.arrival.plateFocus); }).catch(() => { setTextMode(true); ui.fallback('Opening artwork could not load. The reading view remains available.'); });
+  if (!textMode) scene?.render(opening);
+  ui.begin.focus();
+}
+ui.replay.addEventListener('click', replayOpening);
+ui.closingReplay.addEventListener('click', replayOpening);
+ui.closingMap.addEventListener('click', () => {
+  if (state !== 'complete') return;
+  // Retain the last selected record and the user's presentation preference.
+  state = 'settled';
+  ui.settled(worlds[currentIndex]);
+  updateControls();
+  setMapMode(true);
 });
-motionMedia.addEventListener('change', event => { reducedMotion = event.matches; if (reducedMotion && state === 'travelling') void settle(); });
+ui.modeToggle.addEventListener('click', () => setTextMode(!textMode));
+ui.motionToggle.addEventListener('click', () => {
+  motionOverride = !reducedMotion;
+  reducedMotion = motionOverride;
+  ui.setReducedMotion(reducedMotion);
+  if (reducedMotion && state === 'travelling') void settle(true);
+});
+motionMedia.addEventListener('change', event => {
+  if (motionOverride !== null) return;
+  reducedMotion = event.matches;
+  ui.setReducedMotion(reducedMotion);
+  if (reducedMotion && state === 'travelling') void settle(true);
+});
 window.addEventListener('resize', () => scene?.resize());
-for (const world of worlds) ui.destination.add(new Option(world.label, world.id));
+ui.setReducedMotion(reducedMotion);
 updateControls();
-plates.prepare(config.arrival.platePath).then(image => { if (state === 'opening') plates.show(image, config.arrival.plateFocus); }).catch(() => ui.fallback('Opening artwork could not load. You can still begin the voyage.'));
+plates.prepare(config.arrival.platePath).then(image => { if (state === 'opening') plates.show(image, config.arrival.plateFocus); }).catch(() => { setTextMode(true); ui.fallback('Opening artwork could not load. The reading view remains available.'); });
+cockpit.addEventListener('error', () => { setTextMode(true); ui.fallback('Cinematic imagery is unavailable. The reading view remains available.'); });
 scene = createScene(sceneContainer, config, failure);
-if (scene) scene.render(opening);
+if (scene && !textMode) scene.render(opening);

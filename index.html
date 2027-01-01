@@ -16,7 +16,7 @@
         <img id="cockpit" class="cockpit" alt="" aria-hidden="true" />
       </div>
       <aside id="navigation" class="flight-computer" aria-label="Flight computer">
-        <p id="navigation-state" class="flight-state" role="status" aria-live="polite">Destination programmed</p>
+        <p id="navigation-state" class="flight-state">Destination programmed</p>
         <p id="navigation-destination" class="flight-destination">Artificial Intelligence</p>
         <div class="telemetry" aria-label="Voyage telemetry">
           <span><small>Distance</small><b id="distance-value">— pc</b></span>
@@ -24,6 +24,7 @@
           <span><small>Progress</small><b id="route-value">0%</b></span>
         </div>
       </aside>
+      <div id="flight-hud" class="flight-hud" aria-hidden="true"><span>Warp drive engaged</span><small>Destination</small><strong id="hud-destination">Artificial Intelligence</strong></div>
       <section class="intro" aria-labelledby="destination-title">
         <h1 id="destination-title"><span class="title-year">2026</span><span class="title-name">A YEAR IN ORBIT</span></h1>
         <p id="journey-subtitle" class="subtitle">A journey through a year of discovery</p>
@@ -32,15 +33,56 @@
         <div class="actions">
           <button id="begin" type="button">Begin voyage</button>
           <button id="skip" type="button" hidden>Skip flight</button>
-          <div id="route-controls" class="route-controls" hidden>
-            <button id="previous" type="button">Previous</button>
-            <button id="next" type="button">Continue</button>
-            <label for="destination">Destination</label>
-            <select id="destination" aria-label="Jump to destination"></select>
-            <button id="replay" type="button">Replay opening</button>
-          </div>
         </div>
       </section>
+      <div class="presentation-controls" role="group" aria-label="Presentation preferences">
+        <button id="motion-toggle" type="button" aria-pressed="false">Warp drive</button>
+        <button id="mode-toggle" type="button" aria-pressed="false">Reading view</button>
+        <button id="map-toggle" type="button">Star map</button>
+        <button data-music-toggle type="button" aria-pressed="true" aria-label="Background music">Music on</button>
+      </div>
+      <section id="archive-panel" class="archive-panel" aria-label="Destination milestones" hidden>
+        <div class="archive-topline">
+          <span>2026 milestones</span>
+        </div>
+        <div id="archive-body" class="archive-body">
+          <p id="destination-introduction" class="destination-introduction" hidden></p>
+          <div class="record-picker">
+            <label for="record-select">Select milestone</label>
+            <select id="record-select"></select>
+          </div>
+          <div id="record-content" class="record-scroll"></div>
+        </div>
+      </section>
+      <nav id="route-controls" class="route-controls" aria-label="Voyage navigation" hidden>
+        <button id="previous" type="button">Previous</button>
+        <button id="next" type="button">Next</button>
+      </nav>
+      <section id="star-map" class="star-map" aria-labelledby="map-title" hidden>
+        <header class="map-header"><div><p class="map-eyebrow">2026 · A YEAR IN ORBIT</p><h2 id="map-title">Star map</h2><p class="map-hint">Choose your next destination.</p></div><div class="map-controls"><button id="map-text" type="button">Reading view</button><button id="map-return" type="button">Return to voyage</button><button data-music-toggle type="button" aria-pressed="true" aria-label="Background music">Music on</button></div></header>
+        <div id="map-chart" class="map-chart" role="group" aria-label="Eight destinations"><div id="map-routes" aria-hidden="true"></div></div>
+        <footer class="map-footer"><button id="replay" type="button">Replay opening</button></footer>
+      </section>
+      <section id="closing-screen" class="closing-screen" aria-labelledby="closing-title" hidden>
+        <div class="closing-content">
+          <p class="closing-status">Voyage complete</p>
+          <h1 id="closing-title" tabindex="-1">Until the next orbit.</h1>
+          <p class="closing-project">2026 — A Year in Orbit</p>
+          <p class="closing-credit">Created by MinervaRose for the <a href="https://dev.to/challenges/new-year-2026-12-30" target="_blank" rel="noopener noreferrer">DEV New Year Challenge</a>.</p>
+          <div class="closing-actions">
+            <button id="closing-replay" type="button">Begin again</button>
+            <button id="closing-map" type="button">Star map</button>
+            <button data-music-toggle type="button" aria-pressed="true" aria-label="Background music">Music on</button>
+          </div>
+          <p class="music-credit"><a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000024" target="_blank" rel="noopener noreferrer">Newer Wave</a> by Kevin MacLeod · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+          <nav class="closing-links" aria-label="Project links">
+            <a href="https://minervarose.github.io/">Portfolio</a>
+            <a href="https://github.com/MinervaRose/2026-a-year-in-orbit" target="_blank" rel="noopener noreferrer">Source code</a>
+          </nav>
+        </div>
+      </section>
+      <audio id="voyage-music" preload="none" loop hidden></audio>
+      <p id="destination-announcement" class="sr-only" role="status" aria-live="polite"></p>
     </main>
     <script type="module" src="/src/main.js"></script>
   </body>

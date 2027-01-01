@@ -3,8 +3,8 @@
 **Repository:** MinervaRose/2026-a-year-in-orbit  
 **Project owner:** Sabrina (MinervaRose)  
 **Started:** 31 December 2026 (project preparation and first implementation session)  
-**Last recorded:** 31 December 2026, Europe/Paris  
-**Current gate:** WO-001, owner visual acceptance pending  
+**Last recorded:** 1 January 2027, Europe/Paris
+**Current gate:** WO-003 implementation complete; owner acceptance pending
 **Purpose:** Living, append-only engineering and creative journal; source material for a later DEV Codex tutorial, not a release announcement.
 
 This record was reconstructed from the approved preparation package, owner feedback, and Codex reports shared during development. Code, tests and captures described as reported by Codex have not been independently rerun by the author of this log. Exact durations and outcomes are recorded only where known. This document does not supersede the Product Bible, specifications, ADRs or active work orders.
@@ -49,9 +49,9 @@ The original specification favoured distant planetary proxies, restrained stars,
 
 | WO | Scope | Initial allocation | Current status |
 | --- | --- | ---: | --- |
-| WO-001 | Scaffold, shared renderer, opening-to-AI cinematic flight and first arrival | 35 min | In progress: technical checks reported passing; visual gate pending |
-| WO-002 | Complete all routes, planets, writing twins, Oort region and shared navigation | 35 min | Not authorised / not started |
-| WO-003 | Archive records, exploration interface, responsive and accessible fallbacks | 30 min | Not authorised / not started |
+| WO-001 | Scaffold, shared renderer, opening-to-AI cinematic flight and first arrival | 35 min | Owner accepted; committed as `72cebdb` |
+| WO-002 | Complete all routes, planets, writing twins, Oort region and shared navigation | 35 min | Owner accepted; committed as `db12315` |
+| WO-003 | Archive records, exploration interface, responsive and accessible fallbacks | 30 min | Implemented and verified locally; owner acceptance pending; uncommitted |
 | WO-004 | Release verification, documentation, licensing and deployment setup | 20 min | Not authorised / not started |
 | Total | Initial implementation allocation | 120 min | Revised actual total not yet known |
 
@@ -59,7 +59,7 @@ Governance: read the active WO and its specified read set; implement only author
 
 ## 3. Development journal
 
-All entries below are dated 31 December 2026. They are in chronological order; sessions without reliable elapsed times are marked unknown.
+Entries below are in chronological order; sessions without reliable elapsed times are marked unknown.
 
 ### 3.1 — WO-001 initial implementation
 
@@ -372,3 +372,56 @@ and continuity during deceleration.
 
 Owner confirmed that the final visual sequence is
 satisfactory. WO-002 accepted.
+
+### 1 January 2027 — WO-003 archive and accessible navigation implementation
+
+- **Objective:** Make all eight arrivals substantive archive chapters while retaining the accepted cockpit, artwork, warp and approach continuity.
+- **Implementation:** Added one data-driven record renderer for the 29 approved records. It shows record type, precision-preserving date, experience, outcome, learning, grouped items and only supplied HTTPS source links. The eleven writing records display “Medium article / essay”; both writing destinations explain that these are not formal research papers. The configured Mentoring & Assessment subtitle is displayed verbatim. Each arrival opens the first approved record, with selection remembered per destination. Record selection does not start a flight. A collapsible left archive panel preserves artwork; mobile uses a naturally scrolling page. Existing Previous, Continue, direct jump, Skip and Replay remain attached to the one voyage controller.
+- **Accessibility:** Added a discoverable text archive and in-session motion control alongside the OS reduced-motion preference. Destination changes use one polite announcement rather than per-frame telemetry. Native controls, visible focus, semantic links and HTTPS `noopener noreferrer` source links remain keyboard accessible. Text mode preserves destination and selected record and has no ongoing render loop. WebGL absence, context loss and arrival-image failure expose the text archive.
+- **Verification:** `npm.cmd test` passed 11/11, `npm.cmd run check:data` passed (8 destinations, 29 records, 9 plates, 10 auxiliary visuals), and `npm.cmd run build` passed outside the sandbox after Windows denied Vite config access inside it. The existing >500 kB chunk warning remains. Headless Chrome checked every record and source-link rendering, all eight stops, grouped items, essay labels, Mentoring subtitle, record selection, Previous/Continue/direct navigation, Skip, Replay, mode selection retention and archive collapse. Keyboard Enter and Tab activated the motion and text controls, and the destination announcement matched the selected world. A normal AI-to-Earth flight retained a decoded authored background at four sampled moments with the procedural canvas hidden and no runtime exceptions. Injected WebGL absence, context loss and blocked AI artwork each left the archive available. Desktop 1440×900 and 1366×768, mobile 390px and 320px had no horizontal overflow in the inspected states; the 320px archive used document scrolling rather than a trapped inner region.
+- **Visual evidence (local, ignored):** `review/wo-003/ai-1440.png`, `earth-multiple-1440.png`, `oort-1440.png`, `oort-mobile-390.png`, `archive-mobile-320.png`, `text-1366.png`, and `browser-result.json`. The AI, Oort, text and mobile captures were inspected.
+- **Limitations and owner action:** Browser checks used headless Chrome, not a physical phone or independent screen-reader session. The source URLs were rendered from the owner-approved dataset but not individually opened in this WO. Owner visual and accessibility acceptance remains pending. No commit, push, deployment or WO-004 work was performed.
+- **Status:** STOP — awaiting owner review of WO-003.
+
+### 1 January 2027 — WO-003 final UX integration
+
+- **Owner revision:** The owner validated all 29 revised archive records, their source links and four additional MSc contribution links, the type-specific presentation notes, the local Space Grotesk font and the revised star map reference. The authoritative `data/archive.json` was preserved without further edits.
+- **UX decisions:** The cinematic archive now uses a compact record selector only for multi-record destinations, keeps Previous and Next outside the reading area, and retains collapse/reopen in cinematic view. Warp drive and Instant travel use the existing motion preference, including the OS default and manual override. Direct map and text navigation settle immediately; Previous and Next use the accepted cinematic route only in Warp drive mode. The opening, cockpit, warp renderer, approach sequence, transition timing and corrected warp visibility remain unchanged.
+- **Star map:** Added an HTML/CSS map of all eight destinations using the supplied opening panorama and individually calibrated crops from the existing approach plates. Its responsive layout, restrained routes, current marker, Oort treatment and Return to voyage follow the approved reference. Replay opening is on the map.
+- **Archive:** The shared renderer now presents essays, tutorials, professional work and experiments per the owner-approved notes, preserving grouped items, source links, dates and paragraph breaks. Approved destination introductions appear once per destination, with the Mentoring & Assessment subtitle not repeated. Text archive is a separate editorial presentation with no cockpit, artwork, telemetry or flight terminology.
+- **Typography and rights:** Local Space Grotesk Regular is loaded by `@font-face`; its SIL Open Font License stays beside the font and is recorded in `docs/RIGHTS_POLICY.md`. No remote font request or dependency was added.
+- **Accessibility and verification:** Native map buttons and controls remain keyboard operable with visible focus. Reduced motion disables decorative movement; Skip remains available during active flight. `npm test` passed 11/11; `npm run check:data` passed for eight destinations, 29 records, nine plates and ten auxiliary visuals; `npm run build` passed outside the sandbox after Windows denied the Vite config read inside it. Headless Chrome checked map navigation, all records and safe rendered links, record retention, Instant travel, Warp drive, Skip, Replay, text mode and responsive 1440×900, 1366×768, 390px and 320px layouts. Injected context loss, absent WebGL and missing AI arrival artwork each retained the text archive. Evidence is under ignored `review/wo-003-final/`.
+- **Limitations:** The existing build chunk warning remains. Browser evidence is from headless Chrome/SwiftShader; physical-device performance, independent screen-reader review and owner visual acceptance remain pending. No commit, push or deployment was performed.
+- **Status:** STOP — awaiting owner visual acceptance of WO-003.
+
+### 1 January 2027 — WO-003 final owner-requested finishing pass
+
+- **Scope:** Four focused changes after the final UX review, using the supplied source snapshot rather than another Codex execution. No new dependency, destination, archive record or visual asset.
+- **Reading view:** Replaced the faint, tiled background with continuous midnight-blue and violet velvet lighting, animated slowly across the full viewport without repeating. Reduced-motion mode retains a static gradient. Renamed the presentation to “Reading view” and the cinematic panel to “2026 milestones”; removed the redundant collapse control and labelled multi-record selection “Select milestone”.
+- **Departure:** Animate only the outgoing, already-visible planetary plate from its settled framing to a slightly smaller scale. A blurred edge fill uses that same plate behind the image. Clear the departure state only after the new arrival plate is committed; the accepted warp, approach, renderer, navigation path, timing and destination artwork remain unchanged.
+- **Closure:** The last destination now offers “Complete voyage”, opening a static final scene with “Until the next orbit.”, project credit, DEV challenge link, portfolio and repository links, and options to begin again or revisit the star map. Reading mode uses a static gradient instead of artwork. No additional flight or ninth destination is introduced.
+- **Verification:** In an isolated copy of the supplied source, Node 24.24.0 tests passed 13/13, including new checks for the ending controls and outgoing-only departure state; `npm run check:data` passed (eight destinations, 29 records, nine plates, ten auxiliary visuals) with the matching approved artwork restored for verification. The modified entry point passed Node syntax checking. Production build was not rerun here: dependencies were absent from the source ZIP and Vite was unavailable in the offline package cache. Browser and actual visual verification remain pending on the owner's working copy.
+- **Status:** STOP — awaiting owner application, local build and visual acceptance; no commit, push or deployment performed. WO-004 has not started.
+
+### 1 January 2027 — WO-003 landing and reading refinements
+
+- **Owner feedback:** Make the primary opening control more prominent, stop Reading view from automatically advancing to the first record, strengthen velvet movement and give the final milestone a thematic title rather than an astronomical place name.
+- **Implementation:** Enlarged Begin voyage and added a brief, restrained nudge and halo pulse (disabled while interacting or with reduced motion). Switching presentation on the opening screen now retains the original landing and requires the visitor to choose Begin voyage or a map destination. Reading view has a larger, more visibly moving diagonal satin sheen across a fixed, non-repeating background, with a static reduced-motion alternative.
+- **Naming:** “Hackathons & Explorations” replaces “The Oort Cloud” as the user-facing milestone title. World labels are shared by the map, arrival and flight computer; the Oort region ID, geometry, five records and visuals are unchanged. Standard Next navigation is consistent across the intermediate stops.
+- **Verification:** 13/13 Node tests passed, including extended opening-mode, title and closing-screen assertions. Data and matching asset validation passed (eight destinations, 29 records, nine plates, ten auxiliary visuals). Modified JavaScript entry points passed syntax checks. No browser playback or production build was performed in this isolated source environment because browser and required installed dependencies are unavailable; owner to check on the local Vite application.
+- **Status:** Awaiting owner application and visual acceptance; no commit, push or deployment. WO-004 not started.
+
+### 1 January 2027 — Owner-authorised soundtrack addition
+
+- **Creative decision:** After accepting the landing refinements, the owner requested optional continuous music and selected Kevin MacLeod's “Newer Wave” from his Incompetech catalogue (ISRC USUAN2000024; CC BY 4.0). This is an explicit addition to the earlier no-audio scope; no other feature or archive changes were made. The official licensed MP3 is to be supplied by the owner at `public/assets/audio/newer-wave.mp3`.
+- **Implementation:** A single looping HTML audio player, independent of Three.js, starts at a visitor's Begin voyage or direct destination selection, without page-load autoplay. Music on/off controls are synchronised across opening, flight, arrival, reading, map and closing screens; the preference is saved locally when available. Audio continues without restarting between destinations. Muting pauses playback, the closing scene fades it out over 1.5 seconds, and replay resets it until a new explicit voyage action. Missing or blocked audio cannot prevent navigation.
+- **Rights:** Credit on the closing screen links to the official track and CC BY 4.0. `public/assets/audio/CREDITS.md` records provenance and the asset's separate license. No third-party audio file was retrieved, altered or included in the patch. Owner must supply the official MP3 and include the licensed asset in release validation.
+- **Verification:** 16/16 Node tests passed, including three soundtrack-controller tests with mocked media covering interaction, continuity, mute persistence, failure recovery, closing fade and replay. Existing data/visual validation passed (eight destinations, 29 records, nine plates, ten auxiliary visuals). Modified JS files passed syntax checks. The actual soundtrack and browser playback, responsive controls and production build must be checked on the owner's working copy; the MP3 and browser/build dependencies were not present in the isolated source snapshot.
+- **Status:** Awaiting owner application, authorized local audio file placement and visual/audio acceptance. No commit, push or deployment; WO-004 not started.
+
+### 1 January 2027 — WO-003 final owner acceptance
+
+The owner validated the cinematic and reading views, star map,
+navigation, landing refinements, closing sequence and soundtrack.
+
+WO-003 accepted. Ready for WO-004.

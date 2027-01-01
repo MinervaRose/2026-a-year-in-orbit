@@ -13,10 +13,51 @@
         "precision": "month",
         "kind": "milestone"
       },
-      "experience": "I completed the final capstone of my MSc in Artificial Intelligence, exploring a governed, multimodal aerospace anomaly-triage architecture: uncertainty-aware routing, evaluation, escalation and auditable decisions.",
-      "outcome": "The capstone and defence concluded the degree, awarded First Class Honours in 2026. A research and educational artefact, not an operational aerospace system.",
-      "learned": "I learned to treat evaluation, uncertainty and human oversight as integral parts of an AI system rather than additions made after modelling.",
-      "items": [],
+      "experience": "My final MSc capstone brought together four previously developed project domains: structured machine learning, deep learning perception, generative AI and agentic workflow design. I integrated these into a modular, multimodal architecture for aerospace anomaly triage under uncertainty.",
+      "outcome": "I designed an exploratory AI architecture combining evidence aggregation, conditional robustness testing, risk-aware routing, bounded decision-making, human oversight and structured audit trails. I successfully defended the project, completed my MSc in Artificial Intelligence with First Class Honours and was among the first graduates of the programme.",
+      "learned": "The capstone allowed me to approach artificial intelligence from a systems architecture perspective. I explored how different AI paradigms could complement one another within a coherent system, and how uncertainty, safeguards, inspectability and human oversight could shape the architecture itself.",
+      "items": [
+        {
+          "title": "Structured machine learning — Exoplanet Signal Classification",
+          "date": null,
+          "sources": [
+            {
+              "label": "Project repository",
+              "url": "https://github.com/MinervaRose/applied-machine-learning"
+            }
+          ]
+        },
+        {
+          "title": "Deep learning — Galaxy Morphology CNN",
+          "date": null,
+          "sources": [
+            {
+              "label": "Project repository",
+              "url": "https://github.com/MinervaRose/deep-learning-systems"
+            }
+          ]
+        },
+        {
+          "title": "Generative AI — Synthetic Satellite VAE",
+          "date": null,
+          "sources": [
+            {
+              "label": "Project repository",
+              "url": "https://github.com/MinervaRose/generative-ai-applications"
+            }
+          ]
+        },
+        {
+          "title": "Agentic AI — Aerospace Anomaly Triage",
+          "date": null,
+          "sources": [
+            {
+              "label": "Project repository",
+              "url": "https://github.com/MinervaRose/design-of-agentic-workflows"
+            }
+          ]
+        }
+      ],
       "sources": [
         {
           "label": "Capstone repository",
@@ -31,9 +72,9 @@
       "type": "training",
       "title": "NASA ARSET — Applied Remote Sensing",
       "date": null,
-      "experience": "I explored foundational remote sensing and three applied uses of satellite observations: agricultural flash drought, aerosols and surface-water monitoring.",
-      "outcome": "Four training achievements in 2026 across complementary sensors, environmental variables and remote sensing methods.",
-      "learned": "I learned to consider what a sensor actually measures, its spatial and temporal limitations, and how complementary observations can improve an environmental interpretation.",
+      "experience": "Building on my previous work in sensor fusion, autonomous systems and scientific observation, I explored specialised Earth observation applications through NASA’s ARSET programme.",
+      "outcome": "Completed four training activities covering remote sensing fundamentals, agricultural flash drought, atmospheric aerosols and surface-water monitoring.",
+      "learned": "I deepened my understanding of satellite-based environmental monitoring through NASA’s interactive observation tools, selecting satellites, observation periods and spectral layers to investigate atmospheric plumes and other environmental phenomena.",
       "items": [
         {
           "title": "Fundamentals of Remote Sensing",
@@ -81,9 +122,9 @@
       "type": "training",
       "title": "UNU-INWEH — Geospatial Data and Drought",
       "date": null,
-      "experience": "I explored geospatial analysis with ChatGPT and Google Earth Engine, and spatiotemporal drought assessment using the Earth Engine platform.",
-      "outcome": "Two courses completed in November 2026 through the United Nations University Institute for Water, Environment and Health.",
-      "learned": "This learning connected geospatial computation with the interpretation of environmental change across space and time, while reinforcing the need to check AI-assisted analysis against the underlying data.",
+      "experience": "I extended my existing AI and data science expertise into geospatial environmental analysis, exploring the combined use of ChatGPT and Google Earth Engine.",
+      "outcome": "Completed two United Nations University courses focused on geospatial data analysis and spatiotemporal drought assessment.",
+      "learned": "I expanded my familiarity with Earth Engine workflows and their application to environmental phenomena, particularly the analysis of drought evolution across space and time.",
       "items": [
         {
           "title": "Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine",
@@ -117,9 +158,9 @@
         "precision": "year",
         "kind": "milestone"
       },
-      "experience": "I explored how remote sensing can support the observation and interpretation of natural hazards, through the Université Grenoble Alpes course on FUN MOOC.",
-      "outcome": "Achievement badge for Remote Sensing of Natural Hazards (ORISAT).",
-      "learned": "This exploration reinforced the importance of choosing observation methods that match the hazard, its dynamics and the evidence available.",
+      "experience": "I broadened my exploration of remote sensing beyond individual environmental variables to the observation and analysis of natural hazards.",
+      "outcome": "Earned the Remote Sensing of Natural Hazards achievement badge through Université Grenoble Alpes.",
+      "learned": "I deepened my understanding of how different remote sensing technologies can be mobilised to investigate natural hazards, in relation to their specific characteristics and dynamics.",
       "items": [],
       "sources": [],
       "reviewStatus": "approved"
@@ -134,9 +175,9 @@
         "precision": "day",
         "kind": "completion"
       },
-      "experience": "I studied the principles behind planetary protection through the Open University, including the need to safeguard environments and scientific investigations during exploration.",
-      "outcome": "Completed the introductory learning activity in October 2026.",
-      "learned": "I gained a wider perspective on space exploration: scientific discovery must also consider contamination, responsibility and the protection of future evidence.",
+      "experience": "I explored the scientific and ethical considerations surrounding planetary exploration and the protection of extraterrestrial environments.",
+      "outcome": "Completed the Open University’s introductory course in planetary protection.",
+      "learned": "I broadened my perspective on space exploration by examining contamination prevention and the preservation of the scientific integrity of extraterrestrial environments.",
       "items": [],
       "sources": [],
       "reviewStatus": "approved"
@@ -151,9 +192,9 @@
         "precision": "month",
         "kind": "publication"
       },
-      "experience": "I developed a concept for an open, participatory discovery platform intended to broaden access to scientific exploration and collaboration.",
-      "outcome": "A published conceptual research artefact proposing a direction for participatory discovery. The platform is not represented as a deployed service.",
-      "learned": "This work clarified the importance of designing participation, evidence and learning together, while separating the promise of a concept from the evidence that a prototype or pilot would need to establish.",
+      "experience": "I believe discovery belongs to everyone. Talent, curiosity and imagination are not confined to prestigious institutions, established disciplines or conventional career paths. With Youzetia, I began exploring how AI and digital environments could make participation in scientific discovery more accessible.",
+      "outcome": "I published a conceptual research manuscript laying the foundations for an independent, participatory discovery platform, where people from diverse backgrounds could collaborate, explore scientific questions and contribute to knowledge creation.",
+      "learned": "Developing Youzetia helped me articulate the kind of technological innovation I want to pursue: opening doors, connecting disciplines, amplifying human ingenuity and preserving intellectual agency. There is still so much to discover. Imagine what we could achieve if more people had the opportunity to participate. My hope is that Youzetia becomes a shared adventure, shaped by people who believe discovery belongs to everyone.",
       "items": [],
       "sources": [
         {
@@ -173,9 +214,9 @@
         "precision": "day",
         "kind": "archive-release"
       },
-      "experience": "I explored Eurasian blue tit vocal sequences as dynamic acoustic signals, using state-space and manifold representations to investigate structure in birdsong.",
-      "outcome": "An archived exploratory research/software release with computational representations of vocal sequences; not a validated biological conclusion.",
-      "learned": "I learned to distinguish useful mathematical representations from biological interpretations, and to treat patterns in latent spaces as hypotheses that require further evidence.",
+      "experience": "What happens when we begin to look at birdsong through the lens of geometry? I explored the vocal sequences of Eurasian blue tits through state-space and manifold representations, bringing together bioacoustics, mathematics and computational science.",
+      "outcome": "I developed and archived an exploratory research project in which acoustic sequences become geometric forms, creating mathematical representations and artistic visualisations of birdsong.",
+      "learned": "I discovered how satisfying it can be to explore the aesthetic potential of mathematical representations. Beyond conventional data science visualisations, representing birdsong through manifolds offered an opportunity to experiment with new ways of seeing acoustic patterns, combining scientific curiosity with artistic expression.",
       "items": [],
       "sources": [
         {
@@ -199,9 +240,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I explored how states, symmetries and mathematical representations can reorganise our understanding of physical reality.",
-      "outcome": "An explanatory Medium essay linking physics, mathematical structure and philosophical interpretation.",
-      "learned": "Writing this essay reinforced how a change of mathematical representation can transform the questions we ask about reality.",
+      "experience": "An exploration of how mathematical structures, states and symmetries can offer a different perspective on the nature of physical reality.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -221,9 +262,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I considered how spinors provide a mathematical language connecting spacetime transformations and internal symmetries.",
-      "outcome": "An accessible Medium essay introducing the relationship between two mathematical geometries.",
-      "learned": "This exploration deepened my interest in the way abstract geometric structures can connect seemingly distinct physical descriptions.",
+      "experience": "An exploration of the mathematical elegance of spinors and their relationship with spacetime and internal symmetries.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -243,9 +284,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I considered persistent AI agents, the safety implications of extended search and the question of when an autonomous system should stop.",
-      "outcome": "A Medium essay on agentic persistence, security and reconsideration.",
-      "learned": "I learned to examine stopping conditions as part of effective agent design, alongside persistence and the ability to explore alternatives.",
+      "experience": "Inspired by an incident involving Hugging Face, this essay examines agentic persistence and the question of when an intelligent system should stop. It forms a philosophical counterpart to Something Worth Disobeying For.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -265,9 +306,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I explored a speculative distinction between an AI model at a moment in time and a system whose development unfolds through a persistent history.",
-      "outcome": "A Medium essay proposing a temporal perspective on AI; it does not establish consciousness or subjective experience.",
-      "learned": "The distinction between retaining information and being changed by experience helped me formulate more precise questions about developmental AI.",
+      "experience": "A speculative exploration of intelligence as something that develops over time, rather than something defined solely by the properties of a model at a given moment.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -287,9 +328,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I used science fiction and emerging discussions of biological computation to consider ethical responsibilities under uncertainty.",
-      "outcome": "A Medium essay published in Alt. on the possible ethical implications of developing new forms of intelligence, without claiming current systems are sentient.",
-      "learned": "This exploration reinforced the value of precaution and epistemic humility when the properties of emerging systems remain uncertain.",
+      "experience": "Published in Alt., this essay explores the ethical questions raised by emerging forms of computation and intelligence through science fiction and epistemic humility.",
+      "outcome": "Published in Alt. on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -305,9 +346,9 @@
       "type": "essay",
       "title": "Living in the Tails — two essays",
       "date": null,
-      "experience": "I explored how statistical rarity, societal design and cognitive diversity can shape a person’s experiences and sense of connection.",
-      "outcome": "Two related personal and philosophical Medium essays published in January and August 2026.",
-      "learned": "Writing the pair helped me connect abstract ideas about distributions and intersections with the lived complexity of mutual recognition.",
+      "experience": "Two related philosophical essays exploring statistical rarity, cognitive diversity, companionship and the experience of living outside conventional distributions.",
+      "outcome": "Two related essays published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [
         {
           "title": "Living in the Tails",
@@ -351,9 +392,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I used literature and science fiction to explore creativity, autonomous goals and what writing might produce in the writer.",
-      "outcome": "A Medium essay examining machine creativity and obedience through a literary thought experiment.",
-      "learned": "The literary lens helped me articulate questions about autonomy that are not resolved simply by evaluating the quality of generated text.",
+      "experience": "Inspired by Isaac Asimov’s Cal, a literary exploration of machine creativity, autonomy, obedience and the significance of the creative act itself.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -373,9 +414,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I reflected on communication, organisational ambiguity and the often invisible work of preparing professional teaching assignments.",
-      "outcome": "A humorous personal Medium essay about the value of clear information, responsibility and professional working conditions.",
-      "learned": "Writing about that experience reinforced the importance of clear specifications, timely answers and explicit responsibilities in educational work.",
+      "experience": "A humorous reflection on organisational ambiguity, professional communication and the sometimes absurd realities of preparing a teaching assignment.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -395,9 +436,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I drew on a science-fiction comedy to explore how reliance on automation could change a society’s relationship with technical expertise.",
-      "outcome": "A reflective Medium essay about cumulative dependence on automated competence.",
-      "learned": "This exploration clarified the need to preserve the ability to understand, interrogate and repair systems as automation becomes more capable.",
+      "experience": "Inspired by the science-fiction comedy Avenue 5, an exploration of our growing dependence on automation and the risk of losing the expertise needed to understand and maintain our technological systems.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -417,9 +458,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I revisited childhood experiences of perception through the lens of language, memory and possible scientific explanations.",
-      "outcome": "A personal Medium essay connecting a remembered perceptual experience with questions about the diversity of cognition.",
-      "learned": "I reflected on the difference between subjective experience and its interpretation, and how difficult it can be to recognise forms of perception unlike our own.",
+      "experience": "A personal essay exploring a childhood perceptual experience through the lens of ticker-tape synesthesia, in which spoken language can be experienced as written words, and reflecting on the diversity of human perception.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -439,9 +480,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I revisited earlier technical learning and considered how knowledge accumulated through curiosity can acquire new significance years later.",
-      "outcome": "A reflective Medium essay about intellectual exploration, interdisciplinary learning and access to discovery.",
-      "learned": "This retrospective helped me articulate why learning can be valuable even before we know which future questions or possibilities it will open.",
+      "experience": "A reflection on the pleasure of learning through curiosity, and how knowledge acquired without an immediate purpose can unexpectedly acquire new significance years later.",
+      "outcome": "Published on Medium.",
+      "learned": "Not applicable to this essay.",
       "items": [],
       "sources": [
         {
@@ -461,9 +502,9 @@
         "precision": "day",
         "kind": "publication"
       },
-      "experience": "I explored four-dimensional ideas through a small interactive visualisation and a Codex-assisted, structured development workflow.",
+      "experience": "An interactive exploration of four-dimensional concepts, using visualisation to investigate how we might represent time and dimensions beyond our everyday perception.",
       "outcome": "The first MinervaRose Codex Labs tutorial and accompanying public repository, published in December 2026.",
-      "learned": "I learned to translate a scientific abstraction into a focused visual experience, and to specify the limits of what the representation actually demonstrates.",
+      "learned": "Explore abstract scientific concepts through visual experimentation while discovering how to translate an ambitious idea into a structured Codex project.",
       "items": [],
       "sources": [
         {
@@ -483,9 +524,9 @@
         "precision": "month",
         "kind": "publication"
       },
-      "experience": "I built a scientific signal exploration exercise using controlled synthetic data, reproducible seeds and documented outputs.",
+      "experience": "A scientific signal investigation using reproducible synthetic data, visual exploration and controlled experimentation.",
       "outcome": "A MinervaRose Codex Labs mission with synthetic datasets, visual inspection and automated verification, published in December 2026.",
-      "learned": "The project reinforced the role of reproducible generation, explicit assumptions and visual checks when building a scientific learning tool.",
+      "learned": "Develop scientific investigative skills while understanding the value of reproducibility, explicit assumptions and automated verification.",
       "items": [],
       "sources": [
         {
@@ -505,9 +546,9 @@
         "precision": "month",
         "kind": "publication"
       },
-      "experience": "I built an exoplanet transit investigation in which synthetic observations can be inspected to infer otherwise invisible planetary properties.",
+      "experience": "An interactive exoplanet transit investigation inviting learners to discover planetary properties through indirect observations.",
       "outcome": "A MinervaRose Codex Labs tutorial project using a structured, testable investigation workflow.",
-      "learned": "I learned how well-designed synthetic investigations can turn model assumptions, measurement noise and uncertain inference into opportunities for active learning.",
+      "learned": "Experience the excitement of discovering something we cannot see directly, while exploring scientific inference, measurement uncertainty and structured software development.",
       "items": [],
       "sources": [
         {
@@ -527,9 +568,9 @@
         "precision": "year",
         "kind": "activity"
       },
-      "experience": "During 2026, I mentored learners working on data science and machine learning projects.",
-      "outcome": "Mentoring focused on project reasoning, model evaluation, methodological choices and explanation, without disclosing learner information.",
-      "learned": "Mentoring reinforced the difference between obtaining an answer and understanding why a method works, what its limitations are and how to justify a decision.",
+      "experience": "Supporting learners with exploratory data analysis, feature engineering, model selection, training, evaluation and interpretation, helping them develop both technical competence and independent scientific reasoning.",
+      "outcome": "Professional mentoring activity in 2026.",
+      "learned": "Not applicable to this professional activity.",
       "items": [],
       "sources": [],
       "reviewStatus": "approved"
@@ -544,9 +585,9 @@
         "precision": "year",
         "kind": "activity"
       },
-      "experience": "I mentored learners training as Data Analysts and Data Engineers, supporting their understanding of data preparation, analysis and data-processing workflows.",
-      "outcome": "Mentoring activity involving analytical reasoning, data quality and the explanation of data-processing decisions.",
-      "learned": "Mentoring reinforced the importance of data quality, traceability and understanding how analysis and data-processing decisions support reliable results.",
+      "experience": "Data Analysts: Supporting data preparation, exploratory analysis, statistical reasoning, visualisation and the communication of findings.\n\nData Engineers: Supporting data processing architectures, ETL workflows, pipeline development, data quality and traceability.",
+      "outcome": "Professional mentoring activity in 2026.",
+      "learned": "Not applicable to this professional activity.",
       "items": [],
       "sources": [],
       "reviewStatus": "approved"
@@ -561,9 +602,9 @@
         "precision": "year",
         "kind": "activity"
       },
-      "experience": "I participated in professional assessment sessions, reviewing candidates’ work in relation to established evaluation criteria.",
-      "outcome": "Assessment activity undertaken in 2026; no individual candidates, confidential findings or assessment materials disclosed.",
-      "learned": "Assessment reinforced the importance of evidence-based judgement, consistent criteria and distinguishing observable competence from presentation quality.",
+      "experience": "As a GenAI juror, I assess the principles I advocate in my own professional practice: responsible and ethical AI use, risk management, critical thinking and the preservation of human judgement and oversight. I evaluate technical competencies alongside the ability to use AI thoughtfully and responsibly.",
+      "outcome": "Professional assessment activity in 2026.",
+      "learned": "Not applicable to this professional activity.",
       "items": [],
       "sources": [],
       "reviewStatus": "approved"
@@ -578,9 +619,9 @@
         "precision": "year",
         "kind": "activity"
       },
-      "experience": "I explored how deterministic ledger analytics and explainable AI can support preparation for financial review without replacing professional judgement.",
-      "outcome": "An OpenAI Build Week prototype with evidence-oriented findings, optional AI explanations and human review.",
-      "learned": "I learned to place deterministic evidence before AI explanation, limiting what a language model is allowed to infer or change.",
+      "experience": "An OpenAI Build Week prototype combining deterministic ledger analytics with explainable AI to support financial review preparation through evidence-based findings and human oversight.",
+      "outcome": "Exploratory project.",
+      "learned": "Not applicable to this experiment.",
       "items": [],
       "sources": [
         {
@@ -600,9 +641,9 @@
         "precision": "month",
         "kind": "activity"
       },
-      "experience": "I developed a Gothic literary-correspondence interface extension for SillyTavern, transforming the latency of local AI generation into an atmospheric waiting experience with optional appearance and sound.",
-      "outcome": "A dependency-free UI extension, with a standalone preview and event-handling tests, validated on Linux Mint with Ollama against the documented SillyTavern version.",
-      "learned": "I learned how interface design can turn an unavoidable technical constraint into part of an experience, while keeping lifecycle events, privacy and optional settings under explicit control.",
+      "experience": "A Gothic-inspired extension for SillyTavern, transforming the waiting time associated with local AI generation into an atmospheric literary experience, with customisable visuals and optional sound.",
+      "outcome": "Exploratory project.",
+      "learned": "Not applicable to this experiment.",
       "items": [],
       "sources": [
         {
@@ -622,9 +663,9 @@
         "precision": "month",
         "kind": "activity"
       },
-      "experience": "I built an explainable assistant to help someone inspect an airline compensation refusal, organising the available evidence and providing a structured second opinion.",
-      "outcome": "An OpenAI Build Week prototype; a decision-support tool rather than a legal determination or guarantee of compensation.",
-      "learned": "The project reinforced the importance of transparent reasoning, careful handling of incomplete evidence and explicit limits when designing an assistant for real-world decisions.",
+      "experience": "An OpenAI Build Week prototype designed to help travellers examine airline compensation refusals, organise supporting evidence and obtain a structured, explainable second opinion.",
+      "outcome": "Exploratory project.",
+      "learned": "Not applicable to this experiment.",
       "items": [],
       "sources": [
         {
@@ -644,9 +685,9 @@
         "precision": "month",
         "kind": "activity"
       },
-      "experience": "I built a whimsical daily logic puzzle on Reddit Devvit, using a mischievous raccoon character and a recurring puzzle format.",
-      "outcome": "A playful hackathon project built for the Reddit Devvit platform, publicly described in 2026.",
-      "learned": "This project showed how a small, well-defined recurring interaction can connect technical constraints, logical game design and creative storytelling.",
+      "experience": "A whimsical Reddit Devvit hackathon project combining daily logic puzzles, storytelling and a mischievous raccoon.",
+      "outcome": "Exploratory project.",
+      "learned": "Not applicable to this experiment.",
       "items": [],
       "sources": [
         {
@@ -662,9 +703,9 @@
       "type": "experiment",
       "title": "Plant Watering Widget",
       "date": null,
-      "experience": "I developed a compact Electron desktop widget that uses Open-Meteo weather data to suggest when plants may need watering, bringing temperature, rain and humidity information into a small everyday interface.",
-      "outcome": "A desktop widget with an animated plant companion, geolocation support, watering suggestions, pin-to-desktop mode and refresh.",
-      "learned": "This project reinforced how a focused interface can translate environmental observations into accessible everyday suggestions, without treating weather information as a direct measurement of a plant’s needs.",
+      "experience": "A small animated desktop companion using Open-Meteo weather data to provide everyday plant-watering suggestions. A playful experiment bringing environmental data into an accessible and charming interface.",
+      "outcome": "Exploratory project.",
+      "learned": "Not applicable to this experiment.",
       "items": [],
       "sources": [
         {

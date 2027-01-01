@@ -14,3 +14,11 @@ The owner-supplied WO-001 opening panorama, transparent cockpit foreground and w
 The owner-authorised `ai-approach.webp` reuses the original blue crystalline preparation opening artwork without modification. Its provenance and original checksum are recorded separately in the asset manifest under the same visual-asset rights reservation.
 
 The seven WO-002 owner-supplied approach WebP files are original AI-generated distant views derived from the matching approved arrival artwork and the accepted AI approach framing. Their individual hashes, dimensions and provenance are recorded in the manifest. They carry the same visual-asset rights reservation and do not change the nine primary-plate count.
+
+The locally supplied Space Grotesk Regular font in `public/assets/fonts/space-grotesk/` is copyright 2020 The Space Grotesk Project Authors. It is licensed under the SIL Open Font License 1.1; the supplied `OFL.txt` is retained alongside the font. This third-party font is not covered by the project's code, documentation or visual-asset licences.
+
+### Soundtrack
+
+Newer Wave by Kevin MacLeod (incompetech.com).
+Licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0).

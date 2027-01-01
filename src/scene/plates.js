@@ -42,6 +42,21 @@ export function createPlates(container, base = import.meta.env.BASE_URL) {
     active.classList.remove('incoming');
     active.style.opacity = '1';
   }
-  function dispose() { for (const image of images) image.remove(); }
-  return { prepare, show, setOpacity, commit, dispose };
+  // Mark only the outgoing, already-visible image. Incoming arrival plates
+  // must never inherit the departure animation.
+  function beginDeparture() {
+    if (active.hidden) return;
+    container.style.setProperty('--departure-image', `url(${JSON.stringify(active.src)})`);
+    container.style.setProperty('--departure-focus', active.style.objectPosition || 'center');
+    container.classList.add('departure-hold');
+    active.classList.add('departing');
+  }
+  function endDeparture() {
+    container.classList.remove('departure-hold');
+    container.style.removeProperty('--departure-image');
+    container.style.removeProperty('--departure-focus');
+    for (const image of images) image.classList.remove('departing');
+  }
+  function dispose() { endDeparture(); for (const image of images) image.remove(); }
+  return { prepare, show, setOpacity, commit, beginDeparture, endDeparture, dispose };
 }
