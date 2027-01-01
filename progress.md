@@ -425,3 +425,12 @@ The owner validated the cinematic and reading views, star map,
 navigation, landing refinements, closing sequence and soundtrack.
 
 WO-003 accepted. Ready for WO-004.
+
+### 1 January 2027 — WO-004 release validation and Pages preparation
+
+- Added `check:release` to freeze the owner-approved archive, world config and asset manifest bytes; it checks eight destinations, 29 records, all 19 WebP assets and their recorded integrity, local font/audio hashes, rights notices and the Pages base path. Browser decoding confirmed all 19 images at recorded dimensions.
+- Updated the exact Vite pin from 7.3.1 to 7.3.8 after `npm ci` reported a critical development-server advisory. A fresh `npm ci`, 16 Node tests, `check:data`, `check:release` and production build passed. npm still reports one low-severity transitive development advisory. The existing 500 kB JavaScript chunk warning remains.
+- Finalised the public README and separated code, documentation, personal archive, original visuals, font and soundtrack terms in `LICENSE.md`. Prepared a manual-only, least-privilege GitHub Pages workflow that validates and deploys `dist`. No remote action was taken.
+- Production preview returned the configured `/2026-a-year-in-orbit/` route and local audio. Headless Chrome checked opening, direct map, Previous/Next, Skip, reading view, 390 px layout, closing, replay, local font, visual decoding and music continuity/pause/resume. Early cold-load capture showed the initial starfield before the opening artwork decoded; the later opening capture displayed the approved panorama. No runtime exceptions were observed. Owner's accepted WO-003 visual and soundtrack review remains separate evidence.
+- Physical-device FPS, 200% zoom, independent screen reader, every external source opening, and the public Pages URL remain untested or pending owner publication. The ignored `review/wo-004/` report and captures hold the detailed local matrix. No commit, push or deployment was performed.
+- **Status:** STOP — awaiting owner review of WO-004.
