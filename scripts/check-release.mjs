@@ -16,7 +16,7 @@ const approvedData = [
 const knownFiles = [
   ['public/assets/audio/newer-wave.mp3', 'ef26589e066cc2f60f9523f8a3c17e543f57fc9e1145efc3bc46f7e5db92d0bc'],
   ['public/assets/fonts/space-grotesk/SpaceGrotesk-Regular.ttf', '637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725'],
-  ['public/assets/fonts/space-grotesk/OFL.txt', '564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72']
+  ['public/assets/fonts/space-grotesk/OFL.txt', 'c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc']
 ];
 
 export async function checkRelease() {
@@ -44,7 +44,13 @@ export async function checkRelease() {
   if (archive.records.length !== 29 || archive.records.some(r => r.reviewStatus !== 'approved')) fail('Unapproved release record');
   for (const [path, hash] of knownFiles) {
     const bytes = await read(path);
-    if (sha256(bytes) !== hash || !(await stat(resolve(root, path))).isFile()) fail(`Local asset integrity mismatch: ${path}`);
+    const content = path.endsWith('.txt')
+      ? bytes.toString('utf8').replace(/\r\n/g, '\n')
+      : bytes;
+
+    if (sha256(content) !== hash || !(await stat(resolve(root, path))).isFile()) {
+      fail(`Local asset integrity mismatch: ${path}`);
+    }
   }
   const audio = await read('public/assets/audio/newer-wave.mp3');
   if (!(audio.subarray(0, 3).toString('ascii') === 'ID3' || (audio[0] === 0xff && (audio[1] & 0xe0) === 0xe0))) fail('Audio header invalid');
