@@ -62,12 +62,14 @@ export function createScene(container, config, onFailure) {
     camera.lookAt(...pose.target);
     worldMeshes.update(Math.min(.05, Math.max(0, delta)));
     const intensity = Math.max(0, Math.min(1, motion.intensity));
-    worldMeshes.setFade(0, motion.targetId, motion.focus);
+    ambient.intensity = .16;
+    // Route geometry continues to update, but only authored imagery is composited.
+    worldMeshes.setFade(0, motion.targetId, motion.focus, motion.passage);
     starMaterial.opacity = 0;
     glowMaterial.opacity = 0;
     light.intensity = 850 * (1 - intensity * .7);
     renderer.render(scene, camera);
-    warp.render(delta, intensity);
+    warp.render(delta, intensity, motion.warpVisibility);
   }
   resize();
   return { resize, render, clearMotion() { warp.clear(); }, dispose() {

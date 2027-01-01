@@ -30,3 +30,7 @@ The revised opening and two shared assets are original AI-generated visuals supp
 ## WO-001 planetary approach correction
 
 The original blue crystalline opening artwork from the preparation baseline is reused byte-for-byte as `ai-approach.webp`. It is one destination-specific auxiliary approach visual, not a tenth primary opening/destination plate. The current panorama remains the opening and all eight destination artworks remain unchanged. The manifest validates its baseline hash, dimensions and provenance. The approved cockpit and warp remain the two shared auxiliary visuals.
+
+## WO-002 approach artwork
+
+Seven owner-supplied 1672×941 WebP approach images extend the accepted AI compositor to Earth & Space, Research & Discovery, both writing worlds, Engineering & Creation, Mentoring & Assessment and Oort. The nine primary plates, AI approach, cockpit, warp and opening retain their approved bytes. The manifest records all ten auxiliary visuals separately with dimensions, bytes, SHA-256, provenance, rights and focal positions. WO-002 uses the approved approach images as authored distant views; the twin and Oort compositions receive a gentler enlargement to retain the companion and five icy bodies. This owner-approved cinematic direction supersedes the earlier prohibition on these additional authored approach images.

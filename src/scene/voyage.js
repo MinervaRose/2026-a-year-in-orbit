@@ -20,6 +20,13 @@ export function warpEnvelope(seconds) {
   return smoothstep((seconds - 1) / 1.5) * (1 - smoothstep((seconds - 4.5) / 1.5));
 }
 
+// Visual coverage is separate from warp velocity. Once established, keep
+// the warp opaque underneath approach/arrival until settlement commits.
+export function warpVisibility(seconds) {
+  const acceleration = smoothstep((seconds - 1) / 1.5);
+  return Math.max(0, Math.min(1, (acceleration - .08) / .62));
+}
+
 export function heroPose(world, config) {
   const outward = normalize(subtract(world.center, config.star.center));
   const distance = world.kind === 'planet' ? world.radius * world.heroDistanceRadii : world.viewDistance;

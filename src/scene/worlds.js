@@ -56,11 +56,32 @@ export function createWorlds(scene, config) {
       resources.push(shell.material);
     }
   });
+  const oort = config.worlds.find(world => world.kind === 'outer-region');
+  const icyGeometry = new THREE.IcosahedronGeometry(1, 1);
+  const icyPositions = icyGeometry.attributes.position;
+  for (let vertex = 0; vertex < icyPositions.count; vertex++) {
+    const x = icyPositions.getX(vertex), y = icyPositions.getY(vertex), z = icyPositions.getZ(vertex);
+    const uneven = 1 + .13 * Math.sin(x * 13 + y * 7) + .09 * Math.cos(z * 17 - y * 11);
+    icyPositions.setXYZ(vertex, x * uneven, y * uneven, z * uneven);
+  }
+  icyGeometry.computeVertexNormals();
+  resources.push(icyGeometry);
+  for (const body of oort.objects) {
+    const material = new THREE.MeshStandardMaterial({ color: body.color, roughness: oort.objectMaterial.roughness, flatShading: true, transparent: true });
+    const mesh = new THREE.Mesh(icyGeometry, material);
+    mesh.position.fromArray(oort.center.map((value, index) => value + body.offset[index]));
+    mesh.scale.set(body.radius, body.radius * (.78 + (body.seed % 7) * .04), body.radius * (.84 + (body.seed % 5) * .05));
+    mesh.rotation.set(body.seed * .017, body.seed * .031, body.seed * .011);
+    scene.add(mesh);
+    meshes.push({ mesh, world: oort });
+    resources.push(material);
+  }
   return {
-    update(delta) { for (const { mesh, world } of meshes) mesh.rotation.y += delta * world.rotationRadiansPerSecond; },
-    setFade(alpha, targetId, focus = 0) {
+    update(delta) { for (const { mesh, world } of meshes) mesh.rotation.y += delta * (world.rotationRadiansPerSecond || 0); },
+    setFade(alpha, targetId, focus = 0, passage = false) {
       for (const { mesh, shell, world } of meshes) {
-        const visibility = alpha * (world.id === targetId ? 1 : 1 - focus);
+        const selected = world.id === targetId || (passage && world.twinGroup === 'writing' && targetId.startsWith('writing-'));
+        const visibility = alpha * (selected ? 1 : (1 - focus) * .12);
         mesh.visible = visibility > .015;
         mesh.material.opacity = visibility;
         if (shell) { shell.visible = visibility > .015; shell.material.uniforms.strength.value = shell.userData.baseStrength * visibility; }

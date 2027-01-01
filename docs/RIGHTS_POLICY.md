@@ -12,3 +12,5 @@ This is the owner's approved repository rights policy. It applies to A Year in O
 The owner-supplied WO-001 opening panorama, transparent cockpit foreground and warp tunnel texture are original AI-generated project visuals. Their individual provenance, hashes and attribution are recorded in `data/asset_manifest.json`. They are covered by the visual-asset reservation above; their inclusion does not change the code or documentation licences.
 
 The owner-authorised `ai-approach.webp` reuses the original blue crystalline preparation opening artwork without modification. Its provenance and original checksum are recorded separately in the asset manifest under the same visual-asset rights reservation.
+
+The seven WO-002 owner-supplied approach WebP files are original AI-generated distant views derived from the matching approved arrival artwork and the accepted AI approach framing. Their individual hashes, dimensions and provenance are recorded in the manifest. They carry the same visual-asset rights reservation and do not change the nine primary-plate count.

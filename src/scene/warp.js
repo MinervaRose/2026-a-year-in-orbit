@@ -3,6 +3,9 @@ export function createWarpLayer(container, assetPath) {
   layer.className = 'warp-layer';
   layer.hidden = true;
   layer.setAttribute('aria-hidden', 'true');
+  // Opaque fallback also prevents the departed plate leaking through
+  // if the authored texture has not decoded yet.
+  layer.style.backgroundColor = '#060817';
   const images = ['warp-base', 'warp-phase', 'warp-phase'].map(className => {
     const image = document.createElement('img');
     image.className = className;
@@ -14,10 +17,10 @@ export function createWarpLayer(container, assetPath) {
     return image;
   });
   container.append(layer);
-  images[0].style.opacity = '.4';
+  images[0].style.opacity = '1';
   let travel = 0;
-  function render(delta, intensity) {
-    const visible = Math.max(0, Math.min(1, (intensity - .08) / .62));
+  function render(delta, intensity, opacity = (intensity - .08) / .62) {
+    const visible = Math.max(0, Math.min(1, opacity));
     if (visible <= .001) { clear(); return; }
     layer.hidden = false;
     layer.style.opacity = String(visible);

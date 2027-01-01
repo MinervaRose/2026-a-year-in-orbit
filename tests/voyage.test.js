@@ -28,3 +28,27 @@ test('cinematic phases and warp envelope preserve a quiet departure and approach
   assert.equal(warpEnvelope(4.5), 1);
   assert.equal(warpEnvelope(6), 0);
 });
+
+test('every ordered direct route stays clear of all seven planets', () => {
+  const starts = [null, ...config.worlds];
+  for (const source of starts) for (const target of config.worlds) {
+    if (source?.id === target.id) continue;
+    const from = source ? heroPose(source, config) : openingPose(config);
+    const to = heroPose(target, config);
+    const path = makePath(from, to, config.worlds);
+    assert.deepEqual(samplePath(path, 0).position, from.position);
+    assert.deepEqual(samplePath(path, 1).position, to.position);
+    for (const planet of config.worlds.filter(world => world.kind === 'planet')) {
+      assert.ok(closestDistanceToWorld(path, planet, 200) > planet.radius + .4, `${source?.id || 'opening'} -> ${target.id} clips ${planet.id}`);
+    }
+  }
+});
+
+test('the writing twins and Oort region retain their approved bodies', () => {
+  const twins = config.worlds.filter(world => world.twinGroup === 'writing');
+  assert.deepEqual(twins.map(world => world.id), ['writing-reason', 'writing-reflection']);
+  const oort = config.worlds.at(-1);
+  assert.equal(oort.kind, 'outer-region');
+  assert.equal(oort.objects.length, 5);
+  assert.equal(config.worlds.filter(world => world.kind === 'planet').length, 7);
+});

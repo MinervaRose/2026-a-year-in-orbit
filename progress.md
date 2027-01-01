@@ -343,3 +343,32 @@ No further visual refinement of WO-001 is required.
 
 Shared rendering, cockpit, warp and planetary approach
 systems are approved for reuse in subsequent work orders.
+
+### 2027-01-01 — WO-002 implementation and owner review gate
+
+- **Authorisation:** Owner accepted WO-001 and started WO-002 only, supplying seven matching approach images. No commit, push or WO-003 content was authorised.
+- **Implementation:** Copied the seven supplied WebP files byte-for-byte into `public/assets/cinematic/`. A single route controller now covers opening, seven planets and the Oort region with Continue, Previous, direct jump, Skip, reduced-motion immediate settle and opening replay. The accepted cockpit, warp, flight computer, arrival plates and shared approach compositor remain in use. The compositor selects each approach by destination ID and supplied focal point; the twins and Oort receive a gentler push. The procedural scene contains seven planet proxies and five irregular Oort bodies. A brief clear passage frames the writing twins and Oort bodies before the authored approach; the Oort camera aims at its five-body region during that passage. No archive records or arrival artwork were changed.
+- **Validation:** `npm.cmd test` passed 6/6, including sampled clearance of all ordered opening/direct routes; `npm.cmd run check:data` passed (8 destinations, 29 records, 9 primary plates, 10 auxiliary visuals); `npm.cmd run build` passed with the existing >500 kB chunk warning. The build required authorised execution outside the sandbox after Windows denied Vite config access there. Asset validation checked dimensions, bytes and SHA-256 for all shipped imagery.
+- **Browser evidence:** Local ignored `review/wo-002-evidence/` contains all eight desktop destination stills, opening, Earth transit/approach, twin passage/approach, Oort five-body passage/approach, portrait Oort and reduced-motion/Skip arrivals. Headless Chrome/SwiftShader at 1440×900 desktop and 390×844 mobile reported no runtime exceptions. The final state was Oort with Continue disabled; reduced motion settled directly at AI and Skip settled the Earth flight. The desktop twin frame shows both partners; the Oort frame shows five irregular proxies before its five-body plate.
+- **Limitations:** The transit bodies remain stylised distant proxies and the headless SwiftShader review is not a physical-device performance measurement. The full archive explanations, achievements, links, learning reflections and text-mode archive belong to WO-003. Owner visual acceptance of the complete voyage is pending.
+- **Status:** STOP — awaiting owner review; no commit or push.
+
+### 2027-01-01 — WO-002 final cinematic transition continuity correction
+
+- **Owner feedback and authorisation:** Overall artwork, cockpit, warp and destination views are accepted in direction. Brief procedural planets, twin cluster and five polygonal Oort rocks between those states are rejected. The owner requested continuous authored backgrounds for every standard voyage and controls, without new artwork, dependencies or redesign.
+- **Correction:** `src/scene/plates.js` now holds outgoing and incoming decoded plate images concurrently, with the arrival fading over the destination approach before the outgoing plate is retired. `src/main.js` keeps the actual current destination plate, or the opening panorama, beneath warp and approach; it no longer hides that background or uses a dark whole-scene edit at settle. The shared approach image is selected by requested destination ID and revealed only after decode. Skip, reduced motion and failed arrival loading retain an available authored image and navigation. `src/styles.css` keeps the cockpit and HTML separate while hiding the procedural canvas; `src/scene/renderer.js` keeps the route scene active but its proxies invisible. Twin and Oort routes no longer shorten the accepted warp envelope before the authored approach.
+- **Verification:** `npm.cmd test` passed 6/6; `npm.cmd run check:data` passed (8 destinations, 29 records, 9 primary plates, 10 auxiliary visuals); `npm.cmd run build` passed outside the sandbox after Windows denied Vite config access inside it. The existing >500 kB chunk warning remains. A local headless Chrome/SwiftShader run at 1440×900 travelled normally through all eight destinations in sequence, then checked Previous, a direct jump, replay, mobile reduced motion and Skip. Across 56 observations, each frame retained an authored background, the procedural canvas stayed hidden, the desktop cockpit top position stayed fixed and Chrome reported no runtime exceptions. All eight final destination plates matched their IDs. The timed browser captures are representative boundary stills; screenshot overhead shifted some later captures beyond their nominal phase labels. After the final settle UI timing change, the browser check was rerun: Oort completed, reduced motion reached AI, Skip reached Earth and no runtime exceptions were reported.
+- **Visual evidence (local, ignored):** `review/wo-002-continuity/` contains departure, warp, approach, reveal and arrival captures for each stop, plus previous/direct/replay/mobile checks and `browser-result.json`. Inspected the Oort departure, centred warp and five-body approach, the twin companion approach, the direct-jump blend and arrival plates. No proxy spheres or polygonal rocks appear in the inspected frames. `review/wo-002-evidence/` contains additional Earth, twin and Oort transition frames from the first check.
+- **Limitations and owner action:** Browser evidence is from headless SwiftShader, not a physical device. Asset-failure fallback was reviewed in code but not force-failed in the browser. Final visual acceptance remains with the owner. No commit, push or WO-003 work was performed.
+- **Status:** STOP — awaiting final owner acceptance of WO-002.
+
+### 1 January 2027 — WO-002 final owner acceptance
+
+Corrected the warp compositing regression directly
+through source-code inspection and a targeted Git patch.
+
+Added two regression tests covering warp layer opacity
+and continuity during deceleration.
+
+Owner confirmed that the final visual sequence is
+satisfactory. WO-002 accepted.

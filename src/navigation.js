@@ -11,12 +11,16 @@ export function createNavigation(path, destination) {
   const route = document.querySelector('#route-value');
   name.textContent = destination.label;
 
-  const samples = Array.from({ length: 121 }, (_, index) => samplePath(path, index / 120).position);
-  const cumulative = [0];
-  for (let index = 1; index < samples.length; index++) {
-    cumulative.push(cumulative[index - 1] + length(subtract(samples[index], samples[index - 1])));
+  let cumulative, total;
+  function setRoute(nextPath, nextDestination) {
+    name.textContent = nextDestination.label;
+    const samples = Array.from({ length: 121 }, (_, index) => samplePath(nextPath, index / 120).position);
+    cumulative = [0];
+    for (let index = 1; index < samples.length; index++) cumulative.push(cumulative[index - 1] + length(subtract(samples[index], samples[index - 1])));
+    total = cumulative.at(-1);
+    distance.textContent = `${(total * PARSECS_PER_SCENE_UNIT).toFixed(2)} pc`;
+    warp.textContent = '0%'; route.textContent = '0%';
   }
-  const total = cumulative.at(-1);
   let announced = 'Destination programmed';
   function setState(message) {
     if (message !== announced) { state.textContent = message; announced = message; }
@@ -33,8 +37,9 @@ export function createNavigation(path, destination) {
     else if (phase === 'approach') setState('Orbital approach');
     else setState('Flight engaged');
   }
-  distance.textContent = `${(total * PARSECS_PER_SCENE_UNIT).toFixed(2)} pc`;
+  setRoute(path, destination);
   return {
+    setRoute,
     programmed() { setState('Destination programmed'); },
     engage() { update(0, 0, 'departure'); },
     update,

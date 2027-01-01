@@ -11,6 +11,7 @@ export function createApproachLayer(container) {
 
   async function prepare(path) {
     const candidate = new Image();
+    candidate.fetchPriority = 'high';
     candidate.src = publicAssetPath(path);
     await candidate.decode();
     return candidate;
@@ -25,8 +26,8 @@ export function createApproachLayer(container) {
     container.hidden = false;
   }
 
-  function render(progress, opacity) {
-    image.style.transform = `scale(${(1 + 1.15 * smoothstep(progress)).toFixed(4)})`;
+  function render(progress, opacity, push = 1.15) {
+    image.style.transform = `scale(${(1 + push * smoothstep(progress)).toFixed(4)})`;
     container.style.opacity = String(smoothstep(opacity));
   }
 

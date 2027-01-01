@@ -222,6 +222,167 @@
       "attribution": "Original AI-generated warp tunnel texture for 2026 — A Year in Orbit, 31 December 2026.",
       "aiGenerated": true,
       "sha256": "85ab324a624ab72e601178fc12fa9402d4e5f65bbe51f8e0f49d129f58625d32"
+    },
+    {
+      "assetId": "earth-space-approach",
+      "worldId": "earth-space",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/earth-space-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 96506,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "5e2258427ab96661969675157edc06d574147e88b0aaa35e0212e948ee8c3465",
+      "approachFocus": [
+        0.82,
+        0.51
+      ]
+    },
+    {
+      "assetId": "education-approach",
+      "worldId": "education",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/education-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 80356,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "4f1d89dca0fb44cee3ef3cc38233fb40f1f53a07b703b22f3d0ee168b4920f67",
+      "approachFocus": [
+        0.82,
+        0.5
+      ]
+    },
+    {
+      "assetId": "engineering-approach",
+      "worldId": "engineering",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/engineering-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 74688,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "1338a93459bbe6e906e78900bfe5f9ddb5eac777d2948b10ad5afed25a4d90bb",
+      "approachFocus": [
+        0.82,
+        0.51
+      ]
+    },
+    {
+      "assetId": "oort-approach",
+      "worldId": "oort",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/oort-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 61036,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "90d7a3beb04b3cec8951b4a89e6643c22e9a81c1897b2555647c9fde845245be",
+      "approachFocus": [
+        0.74,
+        0.5
+      ]
+    },
+    {
+      "assetId": "research-approach",
+      "worldId": "research",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/research-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 82534,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "e984f618f541cadfee37281b57380e64f5ca50dd46495a63188c761a779fa4f9",
+      "approachFocus": [
+        0.75,
+        0.51
+      ]
+    },
+    {
+      "assetId": "writing-reason-approach",
+      "worldId": "writing-reason",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/writing-reason-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 78952,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "54e93530cb99872da2546471009d0b9e060bc216eede4f9a4a3bb6301a6cd310",
+      "approachFocus": [
+        0.76,
+        0.52
+      ]
+    },
+    {
+      "assetId": "writing-reflection-approach",
+      "worldId": "writing-reflection",
+      "kind": "destination-approach-plate",
+      "path": "assets/cinematic/writing-reflection-approach.webp",
+      "required": true,
+      "status": "ready",
+      "width": 1672,
+      "height": 941,
+      "sizeBytes": 80972,
+      "assetApproval": "owner-authorised-wo-002-approach",
+      "sourceType": "ai-generated",
+      "creator": "Original AI-generated distant view using the existing approved destination artwork and AI approach framing as references, 31 December 2026",
+      "sourceUrl": null,
+      "licence": "Artwork reserved to the extent rights are held; project rights policy applies. No blanket copyright ownership or third-party licence claimed.",
+      "attribution": "Original AI-generated distant approach artwork for 2026 — A Year in Orbit, 31 December 2026.",
+      "aiGenerated": true,
+      "sha256": "b3d3d8e8b12e7121c741c5a95efd022352d6e710932a3ca215c71663284c11ae",
+      "approachFocus": [
+        0.82,
+        0.51
+      ]
     }
   ]
 }

@@ -49,16 +49,18 @@ export async function checkData() {
   }
   const expectedAuxiliary = [
     ['ai-approach', 'destination-approach-plate', 'assets/cinematic/ai-approach.webp'],
+    ...worlds.worlds.slice(1).map(world => [`${world.id}-approach`, 'destination-approach-plate', `assets/cinematic/${world.id}-approach.webp`]),
     ['cockpit-overlay', 'shared-cockpit-overlay', 'assets/cinematic/cockpit-overlay.webp'],
     ['warp-tunnel', 'shared-warp-texture', 'assets/cinematic/warp-tunnel.webp']
   ];
-  if (manifest.auxiliaryAssets?.length !== expectedAuxiliary.length) fail('Expected three auxiliary visuals');
+  if (manifest.auxiliaryAssets?.length !== expectedAuxiliary.length) fail('Expected ten auxiliary visuals');
   for (const [id, kind, path] of expectedAuxiliary) {
     const asset = manifest.auxiliaryAssets.find(item => item.assetId === id);
     if (!asset || asset.kind !== kind || asset.path !== path) fail(`Invalid auxiliary manifest: ${id}`);
     if (!asset.assetApproval) fail(`Auxiliary approval missing: ${id}`);
     if (id === 'ai-approach' && (asset.worldId !== 'ai' || asset.assetApproval !== 'owner-authorised-wo-001-approach')) fail('AI approach approval invalid');
-    if (id !== 'ai-approach' && asset.assetApproval !== 'owner-approved-2026-12-31') fail(`Auxiliary approval invalid: ${id}`);
+    if (id.endsWith('-approach') && id !== 'ai-approach' && (asset.worldId !== id.slice(0, -9) || asset.assetApproval !== 'owner-authorised-wo-002-approach' || !focus(asset.approachFocus))) fail(`Approach approval or focus invalid: ${id}`);
+    if (!id.endsWith('-approach') && asset.assetApproval !== 'owner-approved-2026-12-31') fail(`Auxiliary approval invalid: ${id}`);
     if (id === 'cockpit-overlay' && asset.transparentWindowVerified !== true) fail('Cockpit transparency approval missing');
     await checkAsset(asset, id);
   }

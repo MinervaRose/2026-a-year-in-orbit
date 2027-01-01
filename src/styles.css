@@ -8,12 +8,11 @@ button { font: inherit; }
 .experience { position: relative; width: min(100vw, 177.68svh); aspect-ratio: 1672 / 941; overflow: hidden; background: #060817; isolation: isolate; }
 .viewport, .scene, .plates, .approach, .veil, .cockpit { position: absolute; inset: 0; width: 100%; height: 100%; }
 .viewport { overflow: hidden; }
-.scene { z-index: 1; opacity: 0; transition: opacity 1.6s ease; }
-.in-flight .scene, .arrived .scene { opacity: 1; }
-.scene canvas { display: block; width: 100%; height: 100%; }
-.plates { z-index: 0; pointer-events: none; }
-.plate-reveal .plates, .arrived .plates { z-index: 3; }
-.plate { display: block; width: 100%; height: 100%; object-fit: cover; }
+.scene { z-index: 1; }
+.scene > canvas { display: block; width: 100%; height: 100%; visibility: hidden; }
+.plates { pointer-events: none; }
+.plate { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.plate.incoming { z-index: 3; }
 .approach { z-index: 2; overflow: hidden; pointer-events: none; }
 .approach img { display: block; width: 100%; height: 100%; object-fit: cover; will-change: transform; }
 .veil { z-index: 4; background: #060817; opacity: 0; pointer-events: none; transition: opacity .38s ease; }
@@ -63,6 +62,14 @@ button:focus-visible { outline: 3px solid #E3E6F4; outline-offset: 4px; }
 .intro.settled h1 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 300; letter-spacing: -.025em; }
 .arrival-context { margin: .8rem 0 0 .9rem; font-size: clamp(.95rem, 1.2vw, 1.25rem); color: #e2e1ed; }
 .arrived .flight-state, .arrived .flight-destination { display: none; }
+.route-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; max-width: 34rem; }
+.route-controls button, .route-controls select { min-height: 38px; padding: .35rem .7rem; font-size: .78rem; background: rgba(15, 16, 43, .85); box-shadow: none; }
+.route-controls select { color: #f0eeff; border: 1px solid rgba(193,178,255,.82); border-radius: .4rem; max-width: 13rem; }
+.route-controls label { font-size: .78rem; }
+.route-controls button:disabled { opacity: .4; cursor: default; }
+.route-controls select:focus-visible { outline: 3px solid #E3E6F4; outline-offset: 3px; }
+.experience[data-world="education"] .intro.settled h1 { max-width: 24rem; font-size: clamp(2.2rem, 3vw, 2.8rem); }
+.experience[data-world="education"] .arrival-context { max-width: 23rem; line-height: 1.45; }
 
 @media (max-width: 700px) {
   body { display: block; }
