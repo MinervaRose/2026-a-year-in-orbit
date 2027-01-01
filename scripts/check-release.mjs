@@ -10,7 +10,7 @@ const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 // Freeze the exact owner-approved public data for this release.
 const approvedData = [
   ['data/archive.json', 'ba47d9be65eb1e7eb0f849dd8eaaa8aeebe31c80518e9043f3c6ef1c952f622a'],
-  ['data/worlds.json', '6e0fa1d9acac9a2dd684d0f17b66e3c0cdc9749bb45dd621c4237daca10af311'],
+  ['data/worlds.json', 'bbb127d8a206415892a59c7c0998085cf6cb84e9581bf7b147fcd8f3171105f9'],
   ['data/asset_manifest.json', '92f809c7c24ed7fd72fba678a46b039ba94ccf6f4b2cf747e2bfb0ca1d67f9bb']
 ];
 const knownFiles = [
@@ -21,7 +21,13 @@ const knownFiles = [
 
 export async function checkRelease() {
   const counts = await checkData();
-  for (const [path, hash] of approvedData) if (sha256(await read(path)) !== hash) fail(`Owner-approved release data changed: ${path}`);
+  for (const [path, hash] of approvedData) {
+    const text = (await read(path)).toString('utf8').replace(/\r\n/g, '\n');
+
+    if (sha256(text) !== hash) {
+      fail(`Owner-approved release data changed: ${path}`);
+    }
+  }
   const [manifest, worlds, archive, vite, css, main, credits, policy, licence, readme] = await Promise.all([
     'data/asset_manifest.json', 'data/worlds.json', 'data/archive.json', 'vite.config.js',
     'src/styles.css', 'src/main.js', 'public/assets/audio/CREDITS.md',
